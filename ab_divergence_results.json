@@ -1,0 +1,7758 @@
+{
+  "config": {
+    "n_steps": 80,
+    "reset_step": 40,
+    "seed": 42
+  },
+  "summary": {
+    "A_STATELESS": {
+      "mean_gap_all": 0.2147,
+      "mean_gap_post_reset": 0.2156,
+      "mean_acc_post_reset": 78.44,
+      "final_phi": 0.4792,
+      "meta_used_turns": 0,
+      "frozen_turns": 0,
+      "writes_committed": 0,
+      "final_traits": {
+        "curiosity": 0.5,
+        "stability": 0.5,
+        "vigilance": 0.5
+      },
+      "trait_divergence_from_A": 0.0
+    },
+    "B_STORAGE_ONLY": {
+      "mean_gap_all": 0.2147,
+      "mean_gap_post_reset": 0.2156,
+      "mean_acc_post_reset": 78.44,
+      "final_phi": 0.4792,
+      "meta_used_turns": 0,
+      "frozen_turns": 0,
+      "writes_committed": 0,
+      "final_traits": {
+        "curiosity": 0.5,
+        "stability": 0.5,
+        "vigilance": 0.5
+      },
+      "trait_divergence_from_A": 0.0
+    },
+    "C_PERMAMIND": {
+      "mean_gap_all": 0.2015,
+      "mean_gap_post_reset": 0.1948,
+      "mean_acc_post_reset": 80.52,
+      "final_phi": 0.836,
+      "meta_used_turns": 32,
+      "frozen_turns": 0,
+      "writes_committed": 80,
+      "final_traits": {
+        "curiosity": 0.493,
+        "stability": 0.5152,
+        "vigilance": 0.4987
+      },
+      "trait_divergence_from_A": 0.0168
+    },
+    "C_NO_RESET": {
+      "mean_gap_all": 0.2015,
+      "mean_gap_post_reset": 0.1948,
+      "mean_acc_post_reset": 80.52,
+      "final_phi": 0.836,
+      "meta_used_turns": 32,
+      "frozen_turns": 0,
+      "writes_committed": 80,
+      "final_traits": {
+        "curiosity": 0.493,
+        "stability": 0.5152,
+        "vigilance": 0.4987
+      },
+      "trait_divergence_from_A": 0.0168
+    }
+  },
+  "reset_changes_nothing": true,
+  "A": [
+    {
+      "step": 0,
+      "regime": "drift",
+      "gap": 0.2412,
+      "gap_base": 0.2412,
+      "accuracy": 75.9,
+      "phi": 0.4709,
+      "phi_before": 0.05,
+      "used_meta": false,
+      "frozen": false,
+      "effective_lr": 0.0504,
+      "committed": false,
+      "writes_committed": 0,
+      "traits": {
+        "curiosity": 0.5,
+        "stability": 0.5,
+        "vigilance": 0.5
+      },
+      "prediction": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "step": 0,
+      "regime": "drift",
+      "gap": 0.2154,
+      "gap_base": 0.2154,
+      "accuracy": 78.5,
+      "phi": 0.4799,
+      "phi_before": 0.05,
+      "used_meta": false,
+      "frozen": false,
+      "effective_lr": 0.0509,
+      "committed": false,
+      "writes_committed": 0,
+      "traits": {
+        "curiosity": 0.5,
+        "stability": 0.5,
+        "vigilance": 0.5
+      },
+      "prediction": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "step": 0,
+      "regime": "drift",
+      "gap": 0.1983,
+      "gap_base": 0.1983,
+      "accuracy": 80.2,
+      "phi": 0.4857,
+      "phi_before": 0.05,
+      "used_meta": false,
+      "frozen": false,
+      "effective_lr": 0.0512,
+      "committed": false,
+      "writes_committed": 0,
+      "traits": {
+        "curiosity": 0.5,
+        "stability": 0.5,
+        "vigilance": 0.5
+      },
+      "prediction": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "step": 0,
+      "regime": "drift",
+      "gap": 0.1822,
+      "gap_base": 0.1822,
+      "accuracy": 81.8,
+      "phi": 0.4911,
+      "phi_before": 0.05,
+      "used_meta": false,
+      "frozen": false,
+      "effective_lr": 0.0515,
+      "committed": false,
+      "writes_committed": 0,
+      "traits": {
+        "curiosity": 0.5,
+        "stability": 0.5,
+        "vigilance": 0.5
+      },
+      "prediction": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "step": 0,
+      "regime": "drift",
+      "gap": 0.1879,
+      "gap_base": 0.1879,
+      "accuracy": 81.2,
+      "phi": 0.4891,
+      "phi_before": 0.05,
+      "used_meta": false,
+      "frozen": false,
+      "effective_lr": 0.0514,
+      "committed": false,
+      "writes_committed": 0,
+      "traits": {
+        "curiosity": 0.5,
+        "stability": 0.5,
+        "vigilance": 0.5
+      },
+      "prediction": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "step": 0,
+      "regime": "noisy",
+      "gap": 0.2101,
+      "gap_base": 0.2101,
+      "accuracy": 79.0,
+      "phi": 0.4816,
+      "phi_before": 0.05,
+      "used_meta": false,
+      "frozen": false,
+      "effective_lr": 0.0357,
+      "committed": false,
+      "writes_committed": 0,
+      "traits": {
+        "curiosity": 0.5,
+        "stability": 0.5,
+        "vigilance": 0.5
+      },
+      "prediction": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "step": 0,
+      "regime": "noisy",
+      "gap": 0.2284,
+      "gap_base": 0.2284,
+      "accuracy": 77.2,
+      "phi": 0.4754,
+      "phi_before": 0.05,
+      "used_meta": false,
+      "frozen": false,
+      "effective_lr": 0.0354,
+      "committed": false,
+      "writes_committed": 0,
+      "traits": {
+        "curiosity": 0.5,
+        "stability": 0.5,
+        "vigilance": 0.5
+      },
+      "prediction": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "step": 0,
+      "regime": "noisy",
+      "gap": 0.223,
+      "gap_base": 0.223,
+      "accuracy": 77.7,
+      "phi": 0.4771,
+      "phi_before": 0.05,
+      "used_meta": false,
+      "frozen": false,
+      "effective_lr": 0.0355,
+      "committed": false,
+      "writes_committed": 0,
+      "traits": {
+        "curiosity": 0.5,
+        "stability": 0.5,
+        "vigilance": 0.5
+      },
+      "prediction": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "step": 0,
+      "regime": "noisy",
+      "gap": 0.2273,
+      "gap_base": 0.2273,
+      "accuracy": 77.3,
+      "phi": 0.4757,
+      "phi_before": 0.05,
+      "used_meta": false,
+      "frozen": false,
+      "effective_lr": 0.0354,
+      "committed": false,
+      "writes_committed": 0,
+      "traits": {
+        "curiosity": 0.5,
+        "stability": 0.5,
+        "vigilance": 0.5
+      },
+      "prediction": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "step": 0,
+      "regime": "noisy",
+      "gap": 0.2186,
+      "gap_base": 0.2186,
+      "accuracy": 78.1,
+      "phi": 0.4785,
+      "phi_before": 0.05,
+      "used_meta": false,
+      "frozen": false,
+      "effective_lr": 0.0356,
+      "committed": false,
+      "writes_committed": 0,
+      "traits": {
+        "curiosity": 0.5,
+        "stability": 0.5,
+        "vigilance": 0.5
+      },
+      "prediction": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "step": 0,
+      "regime": "noisy",
+      "gap": 0.222,
+      "gap_base": 0.222,
+      "accuracy": 77.8,
+      "phi": 0.4775,
+      "phi_before": 0.05,
+      "used_meta": false,
+      "frozen": false,
+      "effective_lr": 0.0355,
+      "committed": false,
+      "writes_committed": 0,
+      "traits": {
+        "curiosity": 0.5,
+        "stability": 0.5,
+        "vigilance": 0.5
+      },
+      "prediction": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "step": 0,
+      "regime": "noisy",
+      "gap": 0.2253,
+      "gap_base": 0.2253,
+      "accuracy": 77.5,
+      "phi": 0.4764,
+      "phi_before": 0.05,
+      "used_meta": false,
+      "frozen": false,
+      "effective_lr": 0.0355,
+      "committed": false,
+      "writes_committed": 0,
+      "traits": {
+        "curiosity": 0.5,
+        "stability": 0.5,
+        "vigilance": 0.5
+      },
+      "prediction": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "step": 0,
+      "regime": "noisy",
+      "gap": 0.2237,
+      "gap_base": 0.2237,
+      "accuracy": 77.6,
+      "phi": 0.4768,
+      "phi_before": 0.05,
+      "used_meta": false,
+      "frozen": false,
+      "effective_lr": 0.0355,
+      "committed": false,
+      "writes_committed": 0,
+      "traits": {
+        "curiosity": 0.5,
+        "stability": 0.5,
+        "vigilance": 0.5
+      },
+      "prediction": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "step": 0,
+      "regime": "noisy",
+      "gap": 0.2131,
+      "gap_base": 0.2131,
+      "accuracy": 78.7,
+      "phi": 0.4806,
+      "phi_before": 0.05,
+      "used_meta": false,
+      "frozen": false,
+      "effective_lr": 0.0356,
+      "committed": false,
+      "writes_committed": 0,
+      "traits": {
+        "curiosity": 0.5,
+        "stability": 0.5,
+        "vigilance": 0.5
+      },
+      "prediction": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "step": 0,
+      "regime": "noisy",
+      "gap": 0.2197,
+      "gap_base": 0.2197,
+      "accuracy": 78.0,
+      "phi": 0.4782,
+      "phi_before": 0.05,
+      "used_meta": false,
+      "frozen": false,
+      "effective_lr": 0.0355,
+      "committed": false,
+      "writes_committed": 0,
+      "traits": {
+        "curiosity": 0.5,
+        "stability": 0.5,
+        "vigilance": 0.5
+      },
+      "prediction": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "step": 0,
+      "regime": "noisy",
+      "gap": 0.2135,
+      "gap_base": 0.2135,
+      "accuracy": 78.6,
+      "phi": 0.4802,
+      "phi_before": 0.05,
+      "used_meta": false,
+      "frozen": false,
+      "effective_lr": 0.0356,
+      "committed": false,
+      "writes_committed": 0,
+      "traits": {
+        "curiosity": 0.5,
+        "stability": 0.5,
+        "vigilance": 0.5
+      },
+      "prediction": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "step": 0,
+      "regime": "drift",
+      "gap": 0.1959,
+      "gap_base": 0.1959,
+      "accuracy": 80.4,
+      "phi": 0.4864,
+      "phi_before": 0.05,
+      "used_meta": false,
+      "frozen": false,
+      "effective_lr": 0.0512,
+      "committed": false,
+      "writes_committed": 0,
+      "traits": {
+        "curiosity": 0.5,
+        "stability": 0.5,
+        "vigilance": 0.5
+      },
+      "prediction": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "step": 0,
+      "regime": "drift",
+      "gap": 0.1965,
+      "gap_base": 0.1965,
+      "accuracy": 80.3,
+      "phi": 0.486,
+      "phi_before": 0.05,
+      "used_meta": false,
+      "frozen": false,
+      "effective_lr": 0.0512,
+      "committed": false,
+      "writes_committed": 0,
+      "traits": {
+        "curiosity": 0.5,
+        "stability": 0.5,
+        "vigilance": 0.5
+      },
+      "prediction": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "step": 0,
+      "regime": "drift",
+      "gap": 0.2012,
+      "gap_base": 0.2012,
+      "accuracy": 79.9,
+      "phi": 0.4847,
+      "phi_before": 0.05,
+      "used_meta": false,
+      "frozen": false,
+      "effective_lr": 0.0511,
+      "committed": false,
+      "writes_committed": 0,
+      "traits": {
+        "curiosity": 0.5,
+        "stability": 0.5,
+        "vigilance": 0.5
+      },
+      "prediction": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "step": 0,
+      "regime": "drift",
+      "gap": 0.2094,
+      "gap_base": 0.2094,
+      "accuracy": 79.1,
+      "phi": 0.4819,
+      "phi_before": 0.05,
+      "used_meta": false,
+      "frozen": false,
+      "effective_lr": 0.051,
+      "committed": false,
+      "writes_committed": 0,
+      "traits": {
+        "curiosity": 0.5,
+        "stability": 0.5,
+        "vigilance": 0.5
+      },
+      "prediction": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "step": 0,
+      "regime": "drift",
+      "gap": 0.2466,
+      "gap_base": 0.2466,
+      "accuracy": 75.3,
+      "phi": 0.4688,
+      "phi_before": 0.05,
+      "used_meta": false,
+      "frozen": false,
+      "effective_lr": 0.0503,
+      "committed": false,
+      "writes_committed": 0,
+      "traits": {
+        "curiosity": 0.5,
+        "stability": 0.5,
+        "vigilance": 0.5
+      },
+      "prediction": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "step": 0,
+      "regime": "drift",
+      "gap": 0.219,
+      "gap_base": 0.219,
+      "accuracy": 78.1,
+      "phi": 0.4785,
+      "phi_before": 0.05,
+      "used_meta": false,
+      "frozen": false,
+      "effective_lr": 0.0508,
+      "committed": false,
+      "writes_committed": 0,
+      "traits": {
+        "curiosity": 0.5,
+        "stability": 0.5,
+        "vigilance": 0.5
+      },
+      "prediction": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "step": 0,
+      "regime": "drift",
+      "gap": 0.1889,
+      "gap_base": 0.1889,
+      "accuracy": 81.1,
+      "phi": 0.4887,
+      "phi_before": 0.05,
+      "used_meta": false,
+      "frozen": false,
+      "effective_lr": 0.0514,
+      "committed": false,
+      "writes_committed": 0,
+      "traits": {
+        "curiosity": 0.5,
+        "stability": 0.5,
+        "vigilance": 0.5
+      },
+      "prediction": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "step": 0,
+      "regime": "drift",
+      "gap": 0.1855,
+      "gap_base": 0.1855,
+      "accuracy": 81.4,
+      "phi": 0.4898,
+      "phi_before": 0.05,
+      "used_meta": false,
+      "frozen": false,
+      "effective_lr": 0.0514,
+      "committed": false,
+      "writes_committed": 0,
+      "traits": {
+        "curiosity": 0.5,
+        "stability": 0.5,
+        "vigilance": 0.5
+      },
+      "prediction": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "step": 0,
+      "regime": "drift",
+      "gap": 0.2075,
+      "gap_base": 0.2075,
+      "accuracy": 79.2,
+      "phi": 0.4823,
+      "phi_before": 0.05,
+      "used_meta": false,
+      "frozen": false,
+      "effective_lr": 0.051,
+      "committed": false,
+      "writes_committed": 0,
+      "traits": {
+        "curiosity": 0.5,
+        "stability": 0.5,
+        "vigilance": 0.5
+      },
+      "prediction": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "step": 0,
+      "regime": "noisy",
+      "gap": 0.2061,
+      "gap_base": 0.2061,
+      "accuracy": 79.4,
+      "phi": 0.483,
+      "phi_before": 0.05,
+      "used_meta": false,
+      "frozen": false,
+      "effective_lr": 0.0357,
+      "committed": false,
+      "writes_committed": 0,
+      "traits": {
+        "curiosity": 0.5,
+        "stability": 0.5,
+        "vigilance": 0.5
+      },
+      "prediction": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "step": 0,
+      "regime": "noisy",
+      "gap": 0.2137,
+      "gap_base": 0.2137,
+      "accuracy": 78.6,
+      "phi": 0.4802,
+      "phi_before": 0.05,
+      "used_meta": false,
+      "frozen": false,
+      "effective_lr": 0.0356,
+      "committed": false,
+      "writes_committed": 0,
+      "traits": {
+        "curiosity": 0.5,
+        "stability": 0.5,
+        "vigilance": 0.5
+      },
+      "prediction": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "step": 0,
+      "regime": "noisy",
+      "gap": 0.2216,
+      "gap_base": 0.2216,
+      "accuracy": 77.8,
+      "phi": 0.4775,
+      "phi_before": 0.05,
+      "used_meta": false,
+      "frozen": false,
+      "effective_lr": 0.0355,
+      "committed": false,
+      "writes_committed": 0,
+      "traits": {
+        "curiosity": 0.5,
+        "stability": 0.5,
+        "vigilance": 0.5
+      },
+      "prediction": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "step": 0,
+      "regime": "noisy",
+      "gap": 0.2339,
+      "gap_base": 0.2339,
+      "accuracy": 76.6,
+      "phi": 0.4733,
+      "phi_before": 0.05,
+      "used_meta": false,
+      "frozen": false,
+      "effective_lr": 0.0354,
+      "committed": false,
+      "writes_committed": 0,
+      "traits": {
+        "curiosity": 0.5,
+        "stability": 0.5,
+        "vigilance": 0.5
+      },
+      "prediction": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "step": 0,
+      "regime": "noisy",
+      "gap": 0.2262,
+      "gap_base": 0.2262,
+      "accuracy": 77.4,
+      "phi": 0.4761,
+      "phi_before": 0.05,
+      "used_meta": false,
+      "frozen": false,
+      "effective_lr": 0.0355,
+      "committed": false,
+      "writes_committed": 0,
+      "traits": {
+        "curiosity": 0.5,
+        "stability": 0.5,
+        "vigilance": 0.5
+      },
+      "prediction": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "step": 0,
+      "regime": "noisy",
+      "gap": 0.2278,
+      "gap_base": 0.2278,
+      "accuracy": 77.2,
+      "phi": 0.4754,
+      "phi_before": 0.05,
+      "used_meta": false,
+      "frozen": false,
+      "effective_lr": 0.0354,
+      "committed": false,
+      "writes_committed": 0,
+      "traits": {
+        "curiosity": 0.5,
+        "stability": 0.5,
+        "vigilance": 0.5
+      },
+      "prediction": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "step": 0,
+      "regime": "noisy",
+      "gap": 0.2316,
+      "gap_base": 0.2316,
+      "accuracy": 76.8,
+      "phi": 0.474,
+      "phi_before": 0.05,
+      "used_meta": false,
+      "frozen": false,
+      "effective_lr": 0.0354,
+      "committed": false,
+      "writes_committed": 0,
+      "traits": {
+        "curiosity": 0.5,
+        "stability": 0.5,
+        "vigilance": 0.5
+      },
+      "prediction": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "step": 0,
+      "regime": "noisy",
+      "gap": 0.2246,
+      "gap_base": 0.2246,
+      "accuracy": 77.5,
+      "phi": 0.4765,
+      "phi_before": 0.05,
+      "used_meta": false,
+      "frozen": false,
+      "effective_lr": 0.0355,
+      "committed": false,
+      "writes_committed": 0,
+      "traits": {
+        "curiosity": 0.5,
+        "stability": 0.5,
+        "vigilance": 0.5
+      },
+      "prediction": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "step": 0,
+      "regime": "noisy",
+      "gap": 0.2237,
+      "gap_base": 0.2237,
+      "accuracy": 77.6,
+      "phi": 0.4768,
+      "phi_before": 0.05,
+      "used_meta": false,
+      "frozen": false,
+      "effective_lr": 0.0355,
+      "committed": false,
+      "writes_committed": 0,
+      "traits": {
+        "curiosity": 0.5,
+        "stability": 0.5,
+        "vigilance": 0.5
+      },
+      "prediction": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "step": 0,
+      "regime": "noisy",
+      "gap": 0.2103,
+      "gap_base": 0.2103,
+      "accuracy": 79.0,
+      "phi": 0.4816,
+      "phi_before": 0.05,
+      "used_meta": false,
+      "frozen": false,
+      "effective_lr": 0.0357,
+      "committed": false,
+      "writes_committed": 0,
+      "traits": {
+        "curiosity": 0.5,
+        "stability": 0.5,
+        "vigilance": 0.5
+      },
+      "prediction": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "step": 0,
+      "regime": "noisy",
+      "gap": 0.2052,
+      "gap_base": 0.2052,
+      "accuracy": 79.5,
+      "phi": 0.4833,
+      "phi_before": 0.05,
+      "used_meta": false,
+      "frozen": false,
+      "effective_lr": 0.0357,
+      "committed": false,
+      "writes_committed": 0,
+      "traits": {
+        "curiosity": 0.5,
+        "stability": 0.5,
+        "vigilance": 0.5
+      },
+      "prediction": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "step": 0,
+      "regime": "drift",
+      "gap": 0.2048,
+      "gap_base": 0.2048,
+      "accuracy": 79.5,
+      "phi": 0.4833,
+      "phi_before": 0.05,
+      "used_meta": false,
+      "frozen": false,
+      "effective_lr": 0.0511,
+      "committed": false,
+      "writes_committed": 0,
+      "traits": {
+        "curiosity": 0.5,
+        "stability": 0.5,
+        "vigilance": 0.5
+      },
+      "prediction": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "step": 0,
+      "regime": "drift",
+      "gap": 0.2006,
+      "gap_base": 0.2006,
+      "accuracy": 79.9,
+      "phi": 0.4847,
+      "phi_before": 0.05,
+      "used_meta": false,
+      "frozen": false,
+      "effective_lr": 0.0511,
+      "committed": false,
+      "writes_committed": 0,
+      "traits": {
+        "curiosity": 0.5,
+        "stability": 0.5,
+        "vigilance": 0.5
+      },
+      "prediction": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "step": 0,
+      "regime": "drift",
+      "gap": 0.201,
+      "gap_base": 0.201,
+      "accuracy": 79.9,
+      "phi": 0.4847,
+      "phi_before": 0.05,
+      "used_meta": false,
+      "frozen": false,
+      "effective_lr": 0.0511,
+      "committed": false,
+      "writes_committed": 0,
+      "traits": {
+        "curiosity": 0.5,
+        "stability": 0.5,
+        "vigilance": 0.5
+      },
+      "prediction": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "step": 0,
+      "regime": "drift",
+      "gap": 0.2209,
+      "gap_base": 0.2209,
+      "accuracy": 77.9,
+      "phi": 0.4778,
+      "phi_before": 0.05,
+      "used_meta": false,
+      "frozen": false,
+      "effective_lr": 0.0508,
+      "committed": false,
+      "writes_committed": 0,
+      "traits": {
+        "curiosity": 0.5,
+        "stability": 0.5,
+        "vigilance": 0.5
+      },
+      "prediction": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "step": 0,
+      "regime": "drift",
+      "gap": 0.2412,
+      "gap_base": 0.2412,
+      "accuracy": 75.9,
+      "phi": 0.4709,
+      "phi_before": 0.05,
+      "used_meta": false,
+      "frozen": false,
+      "effective_lr": 0.0504,
+      "committed": false,
+      "writes_committed": 0,
+      "traits": {
+        "curiosity": 0.5,
+        "stability": 0.5,
+        "vigilance": 0.5
+      },
+      "prediction": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "step": 0,
+      "regime": "drift",
+      "gap": 0.2091,
+      "gap_base": 0.2091,
+      "accuracy": 79.1,
+      "phi": 0.4819,
+      "phi_before": 0.05,
+      "used_meta": false,
+      "frozen": false,
+      "effective_lr": 0.051,
+      "committed": false,
+      "writes_committed": 0,
+      "traits": {
+        "curiosity": 0.5,
+        "stability": 0.5,
+        "vigilance": 0.5
+      },
+      "prediction": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "step": 0,
+      "regime": "drift",
+      "gap": 0.1962,
+      "gap_base": 0.1962,
+      "accuracy": 80.4,
+      "phi": 0.4863,
+      "phi_before": 0.05,
+      "used_meta": false,
+      "frozen": false,
+      "effective_lr": 0.0512,
+      "committed": false,
+      "writes_committed": 0,
+      "traits": {
+        "curiosity": 0.5,
+        "stability": 0.5,
+        "vigilance": 0.5
+      },
+      "prediction": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "step": 0,
+      "regime": "drift",
+      "gap": 0.2008,
+      "gap_base": 0.2008,
+      "accuracy": 79.9,
+      "phi": 0.4847,
+      "phi_before": 0.05,
+      "used_meta": false,
+      "frozen": false,
+      "effective_lr": 0.0511,
+      "committed": false,
+      "writes_committed": 0,
+      "traits": {
+        "curiosity": 0.5,
+        "stability": 0.5,
+        "vigilance": 0.5
+      },
+      "prediction": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "step": 0,
+      "regime": "drift",
+      "gap": 0.2109,
+      "gap_base": 0.2109,
+      "accuracy": 78.9,
+      "phi": 0.4813,
+      "phi_before": 0.05,
+      "used_meta": false,
+      "frozen": false,
+      "effective_lr": 0.051,
+      "committed": false,
+      "writes_committed": 0,
+      "traits": {
+        "curiosity": 0.5,
+        "stability": 0.5,
+        "vigilance": 0.5
+      },
+      "prediction": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "step": 0,
+      "regime": "noisy",
+      "gap": 0.2099,
+      "gap_base": 0.2099,
+      "accuracy": 79.0,
+      "phi": 0.4816,
+      "phi_before": 0.05,
+      "used_meta": false,
+      "frozen": false,
+      "effective_lr": 0.0357,
+      "committed": false,
+      "writes_committed": 0,
+      "traits": {
+        "curiosity": 0.5,
+        "stability": 0.5,
+        "vigilance": 0.5
+      },
+      "prediction": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "step": 0,
+      "regime": "noisy",
+      "gap": 0.2238,
+      "gap_base": 0.2238,
+      "accuracy": 77.6,
+      "phi": 0.4768,
+      "phi_before": 0.05,
+      "used_meta": false,
+      "frozen": false,
+      "effective_lr": 0.0355,
+      "committed": false,
+      "writes_committed": 0,
+      "traits": {
+        "curiosity": 0.5,
+        "stability": 0.5,
+        "vigilance": 0.5
+      },
+      "prediction": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "step": 0,
+      "regime": "noisy",
+      "gap": 0.2293,
+      "gap_base": 0.2293,
+      "accuracy": 77.1,
+      "phi": 0.475,
+      "phi_before": 0.05,
+      "used_meta": false,
+      "frozen": false,
+      "effective_lr": 0.0354,
+      "committed": false,
+      "writes_committed": 0,
+      "traits": {
+        "curiosity": 0.5,
+        "stability": 0.5,
+        "vigilance": 0.5
+      },
+      "prediction": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "step": 0,
+      "regime": "noisy",
+      "gap": 0.2282,
+      "gap_base": 0.2282,
+      "accuracy": 77.2,
+      "phi": 0.4754,
+      "phi_before": 0.05,
+      "used_meta": false,
+      "frozen": false,
+      "effective_lr": 0.0354,
+      "committed": false,
+      "writes_committed": 0,
+      "traits": {
+        "curiosity": 0.5,
+        "stability": 0.5,
+        "vigilance": 0.5
+      },
+      "prediction": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "step": 0,
+      "regime": "noisy",
+      "gap": 0.2293,
+      "gap_base": 0.2293,
+      "accuracy": 77.1,
+      "phi": 0.475,
+      "phi_before": 0.05,
+      "used_meta": false,
+      "frozen": false,
+      "effective_lr": 0.0354,
+      "committed": false,
+      "writes_committed": 0,
+      "traits": {
+        "curiosity": 0.5,
+        "stability": 0.5,
+        "vigilance": 0.5
+      },
+      "prediction": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "step": 0,
+      "regime": "noisy",
+      "gap": 0.2222,
+      "gap_base": 0.2222,
+      "accuracy": 77.8,
+      "phi": 0.4775,
+      "phi_before": 0.05,
+      "used_meta": false,
+      "frozen": false,
+      "effective_lr": 0.0355,
+      "committed": false,
+      "writes_committed": 0,
+      "traits": {
+        "curiosity": 0.5,
+        "stability": 0.5,
+        "vigilance": 0.5
+      },
+      "prediction": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "step": 0,
+      "regime": "noisy",
+      "gap": 0.2279,
+      "gap_base": 0.2279,
+      "accuracy": 77.2,
+      "phi": 0.4754,
+      "phi_before": 0.05,
+      "used_meta": false,
+      "frozen": false,
+      "effective_lr": 0.0354,
+      "committed": false,
+      "writes_committed": 0,
+      "traits": {
+        "curiosity": 0.5,
+        "stability": 0.5,
+        "vigilance": 0.5
+      },
+      "prediction": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "step": 0,
+      "regime": "noisy",
+      "gap": 0.2216,
+      "gap_base": 0.2216,
+      "accuracy": 77.8,
+      "phi": 0.4775,
+      "phi_before": 0.05,
+      "used_meta": false,
+      "frozen": false,
+      "effective_lr": 0.0355,
+      "committed": false,
+      "writes_committed": 0,
+      "traits": {
+        "curiosity": 0.5,
+        "stability": 0.5,
+        "vigilance": 0.5
+      },
+      "prediction": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "step": 0,
+      "regime": "noisy",
+      "gap": 0.2325,
+      "gap_base": 0.2325,
+      "accuracy": 76.7,
+      "phi": 0.4737,
+      "phi_before": 0.05,
+      "used_meta": false,
+      "frozen": false,
+      "effective_lr": 0.0354,
+      "committed": false,
+      "writes_committed": 0,
+      "traits": {
+        "curiosity": 0.5,
+        "stability": 0.5,
+        "vigilance": 0.5
+      },
+      "prediction": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "step": 0,
+      "regime": "noisy",
+      "gap": 0.2231,
+      "gap_base": 0.2231,
+      "accuracy": 77.7,
+      "phi": 0.4771,
+      "phi_before": 0.05,
+      "used_meta": false,
+      "frozen": false,
+      "effective_lr": 0.0355,
+      "committed": false,
+      "writes_committed": 0,
+      "traits": {
+        "curiosity": 0.5,
+        "stability": 0.5,
+        "vigilance": 0.5
+      },
+      "prediction": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "step": 0,
+      "regime": "noisy",
+      "gap": 0.2192,
+      "gap_base": 0.2192,
+      "accuracy": 78.1,
+      "phi": 0.4785,
+      "phi_before": 0.05,
+      "used_meta": false,
+      "frozen": false,
+      "effective_lr": 0.0356,
+      "committed": false,
+      "writes_committed": 0,
+      "traits": {
+        "curiosity": 0.5,
+        "stability": 0.5,
+        "vigilance": 0.5
+      },
+      "prediction": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "step": 0,
+      "regime": "drift",
+      "gap": 0.2052,
+      "gap_base": 0.2052,
+      "accuracy": 79.5,
+      "phi": 0.4833,
+      "phi_before": 0.05,
+      "used_meta": false,
+      "frozen": false,
+      "effective_lr": 0.0511,
+      "committed": false,
+      "writes_committed": 0,
+      "traits": {
+        "curiosity": 0.5,
+        "stability": 0.5,
+        "vigilance": 0.5
+      },
+      "prediction": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "step": 0,
+      "regime": "drift",
+      "gap": 0.1922,
+      "gap_base": 0.1922,
+      "accuracy": 80.8,
+      "phi": 0.4877,
+      "phi_before": 0.05,
+      "used_meta": false,
+      "frozen": false,
+      "effective_lr": 0.0513,
+      "committed": false,
+      "writes_committed": 0,
+      "traits": {
+        "curiosity": 0.5,
+        "stability": 0.5,
+        "vigilance": 0.5
+      },
+      "prediction": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "step": 0,
+      "regime": "drift",
+      "gap": 0.1931,
+      "gap_base": 0.1931,
+      "accuracy": 80.7,
+      "phi": 0.4874,
+      "phi_before": 0.05,
+      "used_meta": false,
+      "frozen": false,
+      "effective_lr": 0.0513,
+      "committed": false,
+      "writes_committed": 0,
+      "traits": {
+        "curiosity": 0.5,
+        "stability": 0.5,
+        "vigilance": 0.5
+      },
+      "prediction": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "step": 0,
+      "regime": "drift",
+      "gap": 0.2147,
+      "gap_base": 0.2147,
+      "accuracy": 78.5,
+      "phi": 0.4799,
+      "phi_before": 0.05,
+      "used_meta": false,
+      "frozen": false,
+      "effective_lr": 0.0509,
+      "committed": false,
+      "writes_committed": 0,
+      "traits": {
+        "curiosity": 0.5,
+        "stability": 0.5,
+        "vigilance": 0.5
+      },
+      "prediction": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "step": 0,
+      "regime": "drift",
+      "gap": 0.2401,
+      "gap_base": 0.2401,
+      "accuracy": 76.0,
+      "phi": 0.4712,
+      "phi_before": 0.05,
+      "used_meta": false,
+      "frozen": false,
+      "effective_lr": 0.0504,
+      "committed": false,
+      "writes_committed": 0,
+      "traits": {
+        "curiosity": 0.5,
+        "stability": 0.5,
+        "vigilance": 0.5
+      },
+      "prediction": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "step": 0,
+      "regime": "drift",
+      "gap": 0.2131,
+      "gap_base": 0.2131,
+      "accuracy": 78.7,
+      "phi": 0.4806,
+      "phi_before": 0.05,
+      "used_meta": false,
+      "frozen": false,
+      "effective_lr": 0.0509,
+      "committed": false,
+      "writes_committed": 0,
+      "traits": {
+        "curiosity": 0.5,
+        "stability": 0.5,
+        "vigilance": 0.5
+      },
+      "prediction": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "step": 0,
+      "regime": "drift",
+      "gap": 0.2024,
+      "gap_base": 0.2024,
+      "accuracy": 79.8,
+      "phi": 0.4843,
+      "phi_before": 0.05,
+      "used_meta": false,
+      "frozen": false,
+      "effective_lr": 0.0511,
+      "committed": false,
+      "writes_committed": 0,
+      "traits": {
+        "curiosity": 0.5,
+        "stability": 0.5,
+        "vigilance": 0.5
+      },
+      "prediction": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "step": 0,
+      "regime": "drift",
+      "gap": 0.1937,
+      "gap_base": 0.1937,
+      "accuracy": 80.6,
+      "phi": 0.487,
+      "phi_before": 0.05,
+      "used_meta": false,
+      "frozen": false,
+      "effective_lr": 0.0513,
+      "committed": false,
+      "writes_committed": 0,
+      "traits": {
+        "curiosity": 0.5,
+        "stability": 0.5,
+        "vigilance": 0.5
+      },
+      "prediction": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "step": 0,
+      "regime": "drift",
+      "gap": 0.1972,
+      "gap_base": 0.1972,
+      "accuracy": 80.3,
+      "phi": 0.486,
+      "phi_before": 0.05,
+      "used_meta": false,
+      "frozen": false,
+      "effective_lr": 0.0512,
+      "committed": false,
+      "writes_committed": 0,
+      "traits": {
+        "curiosity": 0.5,
+        "stability": 0.5,
+        "vigilance": 0.5
+      },
+      "prediction": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "step": 0,
+      "regime": "noisy",
+      "gap": 0.2144,
+      "gap_base": 0.2144,
+      "accuracy": 78.6,
+      "phi": 0.4802,
+      "phi_before": 0.05,
+      "used_meta": false,
+      "frozen": false,
+      "effective_lr": 0.0356,
+      "committed": false,
+      "writes_committed": 0,
+      "traits": {
+        "curiosity": 0.5,
+        "stability": 0.5,
+        "vigilance": 0.5
+      },
+      "prediction": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "step": 0,
+      "regime": "noisy",
+      "gap": 0.2292,
+      "gap_base": 0.2292,
+      "accuracy": 77.1,
+      "phi": 0.475,
+      "phi_before": 0.05,
+      "used_meta": false,
+      "frozen": false,
+      "effective_lr": 0.0354,
+      "committed": false,
+      "writes_committed": 0,
+      "traits": {
+        "curiosity": 0.5,
+        "stability": 0.5,
+        "vigilance": 0.5
+      },
+      "prediction": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "step": 0,
+      "regime": "noisy",
+      "gap": 0.2219,
+      "gap_base": 0.2219,
+      "accuracy": 77.8,
+      "phi": 0.4775,
+      "phi_before": 0.05,
+      "used_meta": false,
+      "frozen": false,
+      "effective_lr": 0.0355,
+      "committed": false,
+      "writes_committed": 0,
+      "traits": {
+        "curiosity": 0.5,
+        "stability": 0.5,
+        "vigilance": 0.5
+      },
+      "prediction": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "step": 0,
+      "regime": "noisy",
+      "gap": 0.2271,
+      "gap_base": 0.2271,
+      "accuracy": 77.3,
+      "phi": 0.4757,
+      "phi_before": 0.05,
+      "used_meta": false,
+      "frozen": false,
+      "effective_lr": 0.0354,
+      "committed": false,
+      "writes_committed": 0,
+      "traits": {
+        "curiosity": 0.5,
+        "stability": 0.5,
+        "vigilance": 0.5
+      },
+      "prediction": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "step": 0,
+      "regime": "noisy",
+      "gap": 0.2319,
+      "gap_base": 0.2319,
+      "accuracy": 76.8,
+      "phi": 0.474,
+      "phi_before": 0.05,
+      "used_meta": false,
+      "frozen": false,
+      "effective_lr": 0.0354,
+      "committed": false,
+      "writes_committed": 0,
+      "traits": {
+        "curiosity": 0.5,
+        "stability": 0.5,
+        "vigilance": 0.5
+      },
+      "prediction": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "step": 0,
+      "regime": "noisy",
+      "gap": 0.2198,
+      "gap_base": 0.2198,
+      "accuracy": 78.0,
+      "phi": 0.4782,
+      "phi_before": 0.05,
+      "used_meta": false,
+      "frozen": false,
+      "effective_lr": 0.0355,
+      "committed": false,
+      "writes_committed": 0,
+      "traits": {
+        "curiosity": 0.5,
+        "stability": 0.5,
+        "vigilance": 0.5
+      },
+      "prediction": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "step": 0,
+      "regime": "noisy",
+      "gap": 0.2257,
+      "gap_base": 0.2257,
+      "accuracy": 77.4,
+      "phi": 0.4761,
+      "phi_before": 0.05,
+      "used_meta": false,
+      "frozen": false,
+      "effective_lr": 0.0355,
+      "committed": false,
+      "writes_committed": 0,
+      "traits": {
+        "curiosity": 0.5,
+        "stability": 0.5,
+        "vigilance": 0.5
+      },
+      "prediction": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "step": 0,
+      "regime": "noisy",
+      "gap": 0.216,
+      "gap_base": 0.216,
+      "accuracy": 78.4,
+      "phi": 0.4795,
+      "phi_before": 0.05,
+      "used_meta": false,
+      "frozen": false,
+      "effective_lr": 0.0356,
+      "committed": false,
+      "writes_committed": 0,
+      "traits": {
+        "curiosity": 0.5,
+        "stability": 0.5,
+        "vigilance": 0.5
+      },
+      "prediction": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "step": 0,
+      "regime": "noisy",
+      "gap": 0.2214,
+      "gap_base": 0.2214,
+      "accuracy": 77.9,
+      "phi": 0.4778,
+      "phi_before": 0.05,
+      "used_meta": false,
+      "frozen": false,
+      "effective_lr": 0.0355,
+      "committed": false,
+      "writes_committed": 0,
+      "traits": {
+        "curiosity": 0.5,
+        "stability": 0.5,
+        "vigilance": 0.5
+      },
+      "prediction": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "step": 0,
+      "regime": "noisy",
+      "gap": 0.2103,
+      "gap_base": 0.2103,
+      "accuracy": 79.0,
+      "phi": 0.4816,
+      "phi_before": 0.05,
+      "used_meta": false,
+      "frozen": false,
+      "effective_lr": 0.0357,
+      "committed": false,
+      "writes_committed": 0,
+      "traits": {
+        "curiosity": 0.5,
+        "stability": 0.5,
+        "vigilance": 0.5
+      },
+      "prediction": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "step": 0,
+      "regime": "noisy",
+      "gap": 0.2088,
+      "gap_base": 0.2088,
+      "accuracy": 79.1,
+      "phi": 0.4819,
+      "phi_before": 0.05,
+      "used_meta": false,
+      "frozen": false,
+      "effective_lr": 0.0357,
+      "committed": false,
+      "writes_committed": 0,
+      "traits": {
+        "curiosity": 0.5,
+        "stability": 0.5,
+        "vigilance": 0.5
+      },
+      "prediction": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "step": 0,
+      "regime": "drift",
+      "gap": 0.2102,
+      "gap_base": 0.2102,
+      "accuracy": 79.0,
+      "phi": 0.4816,
+      "phi_before": 0.05,
+      "used_meta": false,
+      "frozen": false,
+      "effective_lr": 0.051,
+      "committed": false,
+      "writes_committed": 0,
+      "traits": {
+        "curiosity": 0.5,
+        "stability": 0.5,
+        "vigilance": 0.5
+      },
+      "prediction": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "step": 0,
+      "regime": "drift",
+      "gap": 0.2015,
+      "gap_base": 0.2015,
+      "accuracy": 79.9,
+      "phi": 0.4846,
+      "phi_before": 0.05,
+      "used_meta": false,
+      "frozen": false,
+      "effective_lr": 0.0511,
+      "committed": false,
+      "writes_committed": 0,
+      "traits": {
+        "curiosity": 0.5,
+        "stability": 0.5,
+        "vigilance": 0.5
+      },
+      "prediction": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "step": 0,
+      "regime": "drift",
+      "gap": 0.1929,
+      "gap_base": 0.1929,
+      "accuracy": 80.7,
+      "phi": 0.4874,
+      "phi_before": 0.05,
+      "used_meta": false,
+      "frozen": false,
+      "effective_lr": 0.0513,
+      "committed": false,
+      "writes_committed": 0,
+      "traits": {
+        "curiosity": 0.5,
+        "stability": 0.5,
+        "vigilance": 0.5
+      },
+      "prediction": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "step": 0,
+      "regime": "drift",
+      "gap": 0.2171,
+      "gap_base": 0.2171,
+      "accuracy": 78.3,
+      "phi": 0.4792,
+      "phi_before": 0.05,
+      "used_meta": false,
+      "frozen": false,
+      "effective_lr": 0.0508,
+      "committed": false,
+      "writes_committed": 0,
+      "traits": {
+        "curiosity": 0.5,
+        "stability": 0.5,
+        "vigilance": 0.5
+      },
+      "prediction": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    }
+  ],
+  "B": [
+    {
+      "step": 0,
+      "regime": "drift",
+      "gap": 0.2412,
+      "gap_base": 0.2412,
+      "accuracy": 75.9,
+      "phi": 0.4709,
+      "phi_before": 0.05,
+      "used_meta": false,
+      "frozen": false,
+      "effective_lr": 0.0504,
+      "committed": false,
+      "writes_committed": 0,
+      "traits": {
+        "curiosity": 0.5,
+        "stability": 0.5,
+        "vigilance": 0.5
+      },
+      "prediction": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "step": 0,
+      "regime": "drift",
+      "gap": 0.2154,
+      "gap_base": 0.2154,
+      "accuracy": 78.5,
+      "phi": 0.4799,
+      "phi_before": 0.05,
+      "used_meta": false,
+      "frozen": false,
+      "effective_lr": 0.0509,
+      "committed": false,
+      "writes_committed": 0,
+      "traits": {
+        "curiosity": 0.5,
+        "stability": 0.5,
+        "vigilance": 0.5
+      },
+      "prediction": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "step": 0,
+      "regime": "drift",
+      "gap": 0.1983,
+      "gap_base": 0.1983,
+      "accuracy": 80.2,
+      "phi": 0.4857,
+      "phi_before": 0.05,
+      "used_meta": false,
+      "frozen": false,
+      "effective_lr": 0.0512,
+      "committed": false,
+      "writes_committed": 0,
+      "traits": {
+        "curiosity": 0.5,
+        "stability": 0.5,
+        "vigilance": 0.5
+      },
+      "prediction": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "step": 0,
+      "regime": "drift",
+      "gap": 0.1822,
+      "gap_base": 0.1822,
+      "accuracy": 81.8,
+      "phi": 0.4911,
+      "phi_before": 0.05,
+      "used_meta": false,
+      "frozen": false,
+      "effective_lr": 0.0515,
+      "committed": false,
+      "writes_committed": 0,
+      "traits": {
+        "curiosity": 0.5,
+        "stability": 0.5,
+        "vigilance": 0.5
+      },
+      "prediction": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "step": 0,
+      "regime": "drift",
+      "gap": 0.1879,
+      "gap_base": 0.1879,
+      "accuracy": 81.2,
+      "phi": 0.4891,
+      "phi_before": 0.05,
+      "used_meta": false,
+      "frozen": false,
+      "effective_lr": 0.0514,
+      "committed": false,
+      "writes_committed": 0,
+      "traits": {
+        "curiosity": 0.5,
+        "stability": 0.5,
+        "vigilance": 0.5
+      },
+      "prediction": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "step": 0,
+      "regime": "noisy",
+      "gap": 0.2101,
+      "gap_base": 0.2101,
+      "accuracy": 79.0,
+      "phi": 0.4816,
+      "phi_before": 0.05,
+      "used_meta": false,
+      "frozen": false,
+      "effective_lr": 0.0357,
+      "committed": false,
+      "writes_committed": 0,
+      "traits": {
+        "curiosity": 0.5,
+        "stability": 0.5,
+        "vigilance": 0.5
+      },
+      "prediction": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "step": 0,
+      "regime": "noisy",
+      "gap": 0.2284,
+      "gap_base": 0.2284,
+      "accuracy": 77.2,
+      "phi": 0.4754,
+      "phi_before": 0.05,
+      "used_meta": false,
+      "frozen": false,
+      "effective_lr": 0.0354,
+      "committed": false,
+      "writes_committed": 0,
+      "traits": {
+        "curiosity": 0.5,
+        "stability": 0.5,
+        "vigilance": 0.5
+      },
+      "prediction": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "step": 0,
+      "regime": "noisy",
+      "gap": 0.223,
+      "gap_base": 0.223,
+      "accuracy": 77.7,
+      "phi": 0.4771,
+      "phi_before": 0.05,
+      "used_meta": false,
+      "frozen": false,
+      "effective_lr": 0.0355,
+      "committed": false,
+      "writes_committed": 0,
+      "traits": {
+        "curiosity": 0.5,
+        "stability": 0.5,
+        "vigilance": 0.5
+      },
+      "prediction": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "step": 0,
+      "regime": "noisy",
+      "gap": 0.2273,
+      "gap_base": 0.2273,
+      "accuracy": 77.3,
+      "phi": 0.4757,
+      "phi_before": 0.05,
+      "used_meta": false,
+      "frozen": false,
+      "effective_lr": 0.0354,
+      "committed": false,
+      "writes_committed": 0,
+      "traits": {
+        "curiosity": 0.5,
+        "stability": 0.5,
+        "vigilance": 0.5
+      },
+      "prediction": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "step": 0,
+      "regime": "noisy",
+      "gap": 0.2186,
+      "gap_base": 0.2186,
+      "accuracy": 78.1,
+      "phi": 0.4785,
+      "phi_before": 0.05,
+      "used_meta": false,
+      "frozen": false,
+      "effective_lr": 0.0356,
+      "committed": false,
+      "writes_committed": 0,
+      "traits": {
+        "curiosity": 0.5,
+        "stability": 0.5,
+        "vigilance": 0.5
+      },
+      "prediction": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "step": 0,
+      "regime": "noisy",
+      "gap": 0.222,
+      "gap_base": 0.222,
+      "accuracy": 77.8,
+      "phi": 0.4775,
+      "phi_before": 0.05,
+      "used_meta": false,
+      "frozen": false,
+      "effective_lr": 0.0355,
+      "committed": false,
+      "writes_committed": 0,
+      "traits": {
+        "curiosity": 0.5,
+        "stability": 0.5,
+        "vigilance": 0.5
+      },
+      "prediction": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "step": 0,
+      "regime": "noisy",
+      "gap": 0.2253,
+      "gap_base": 0.2253,
+      "accuracy": 77.5,
+      "phi": 0.4764,
+      "phi_before": 0.05,
+      "used_meta": false,
+      "frozen": false,
+      "effective_lr": 0.0355,
+      "committed": false,
+      "writes_committed": 0,
+      "traits": {
+        "curiosity": 0.5,
+        "stability": 0.5,
+        "vigilance": 0.5
+      },
+      "prediction": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "step": 0,
+      "regime": "noisy",
+      "gap": 0.2237,
+      "gap_base": 0.2237,
+      "accuracy": 77.6,
+      "phi": 0.4768,
+      "phi_before": 0.05,
+      "used_meta": false,
+      "frozen": false,
+      "effective_lr": 0.0355,
+      "committed": false,
+      "writes_committed": 0,
+      "traits": {
+        "curiosity": 0.5,
+        "stability": 0.5,
+        "vigilance": 0.5
+      },
+      "prediction": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "step": 0,
+      "regime": "noisy",
+      "gap": 0.2131,
+      "gap_base": 0.2131,
+      "accuracy": 78.7,
+      "phi": 0.4806,
+      "phi_before": 0.05,
+      "used_meta": false,
+      "frozen": false,
+      "effective_lr": 0.0356,
+      "committed": false,
+      "writes_committed": 0,
+      "traits": {
+        "curiosity": 0.5,
+        "stability": 0.5,
+        "vigilance": 0.5
+      },
+      "prediction": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "step": 0,
+      "regime": "noisy",
+      "gap": 0.2197,
+      "gap_base": 0.2197,
+      "accuracy": 78.0,
+      "phi": 0.4782,
+      "phi_before": 0.05,
+      "used_meta": false,
+      "frozen": false,
+      "effective_lr": 0.0355,
+      "committed": false,
+      "writes_committed": 0,
+      "traits": {
+        "curiosity": 0.5,
+        "stability": 0.5,
+        "vigilance": 0.5
+      },
+      "prediction": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "step": 0,
+      "regime": "noisy",
+      "gap": 0.2135,
+      "gap_base": 0.2135,
+      "accuracy": 78.6,
+      "phi": 0.4802,
+      "phi_before": 0.05,
+      "used_meta": false,
+      "frozen": false,
+      "effective_lr": 0.0356,
+      "committed": false,
+      "writes_committed": 0,
+      "traits": {
+        "curiosity": 0.5,
+        "stability": 0.5,
+        "vigilance": 0.5
+      },
+      "prediction": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "step": 0,
+      "regime": "drift",
+      "gap": 0.1959,
+      "gap_base": 0.1959,
+      "accuracy": 80.4,
+      "phi": 0.4864,
+      "phi_before": 0.05,
+      "used_meta": false,
+      "frozen": false,
+      "effective_lr": 0.0512,
+      "committed": false,
+      "writes_committed": 0,
+      "traits": {
+        "curiosity": 0.5,
+        "stability": 0.5,
+        "vigilance": 0.5
+      },
+      "prediction": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "step": 0,
+      "regime": "drift",
+      "gap": 0.1965,
+      "gap_base": 0.1965,
+      "accuracy": 80.3,
+      "phi": 0.486,
+      "phi_before": 0.05,
+      "used_meta": false,
+      "frozen": false,
+      "effective_lr": 0.0512,
+      "committed": false,
+      "writes_committed": 0,
+      "traits": {
+        "curiosity": 0.5,
+        "stability": 0.5,
+        "vigilance": 0.5
+      },
+      "prediction": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "step": 0,
+      "regime": "drift",
+      "gap": 0.2012,
+      "gap_base": 0.2012,
+      "accuracy": 79.9,
+      "phi": 0.4847,
+      "phi_before": 0.05,
+      "used_meta": false,
+      "frozen": false,
+      "effective_lr": 0.0511,
+      "committed": false,
+      "writes_committed": 0,
+      "traits": {
+        "curiosity": 0.5,
+        "stability": 0.5,
+        "vigilance": 0.5
+      },
+      "prediction": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "step": 0,
+      "regime": "drift",
+      "gap": 0.2094,
+      "gap_base": 0.2094,
+      "accuracy": 79.1,
+      "phi": 0.4819,
+      "phi_before": 0.05,
+      "used_meta": false,
+      "frozen": false,
+      "effective_lr": 0.051,
+      "committed": false,
+      "writes_committed": 0,
+      "traits": {
+        "curiosity": 0.5,
+        "stability": 0.5,
+        "vigilance": 0.5
+      },
+      "prediction": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "step": 0,
+      "regime": "drift",
+      "gap": 0.2466,
+      "gap_base": 0.2466,
+      "accuracy": 75.3,
+      "phi": 0.4688,
+      "phi_before": 0.05,
+      "used_meta": false,
+      "frozen": false,
+      "effective_lr": 0.0503,
+      "committed": false,
+      "writes_committed": 0,
+      "traits": {
+        "curiosity": 0.5,
+        "stability": 0.5,
+        "vigilance": 0.5
+      },
+      "prediction": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "step": 0,
+      "regime": "drift",
+      "gap": 0.219,
+      "gap_base": 0.219,
+      "accuracy": 78.1,
+      "phi": 0.4785,
+      "phi_before": 0.05,
+      "used_meta": false,
+      "frozen": false,
+      "effective_lr": 0.0508,
+      "committed": false,
+      "writes_committed": 0,
+      "traits": {
+        "curiosity": 0.5,
+        "stability": 0.5,
+        "vigilance": 0.5
+      },
+      "prediction": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "step": 0,
+      "regime": "drift",
+      "gap": 0.1889,
+      "gap_base": 0.1889,
+      "accuracy": 81.1,
+      "phi": 0.4887,
+      "phi_before": 0.05,
+      "used_meta": false,
+      "frozen": false,
+      "effective_lr": 0.0514,
+      "committed": false,
+      "writes_committed": 0,
+      "traits": {
+        "curiosity": 0.5,
+        "stability": 0.5,
+        "vigilance": 0.5
+      },
+      "prediction": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "step": 0,
+      "regime": "drift",
+      "gap": 0.1855,
+      "gap_base": 0.1855,
+      "accuracy": 81.4,
+      "phi": 0.4898,
+      "phi_before": 0.05,
+      "used_meta": false,
+      "frozen": false,
+      "effective_lr": 0.0514,
+      "committed": false,
+      "writes_committed": 0,
+      "traits": {
+        "curiosity": 0.5,
+        "stability": 0.5,
+        "vigilance": 0.5
+      },
+      "prediction": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "step": 0,
+      "regime": "drift",
+      "gap": 0.2075,
+      "gap_base": 0.2075,
+      "accuracy": 79.2,
+      "phi": 0.4823,
+      "phi_before": 0.05,
+      "used_meta": false,
+      "frozen": false,
+      "effective_lr": 0.051,
+      "committed": false,
+      "writes_committed": 0,
+      "traits": {
+        "curiosity": 0.5,
+        "stability": 0.5,
+        "vigilance": 0.5
+      },
+      "prediction": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "step": 0,
+      "regime": "noisy",
+      "gap": 0.2061,
+      "gap_base": 0.2061,
+      "accuracy": 79.4,
+      "phi": 0.483,
+      "phi_before": 0.05,
+      "used_meta": false,
+      "frozen": false,
+      "effective_lr": 0.0357,
+      "committed": false,
+      "writes_committed": 0,
+      "traits": {
+        "curiosity": 0.5,
+        "stability": 0.5,
+        "vigilance": 0.5
+      },
+      "prediction": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "step": 0,
+      "regime": "noisy",
+      "gap": 0.2137,
+      "gap_base": 0.2137,
+      "accuracy": 78.6,
+      "phi": 0.4802,
+      "phi_before": 0.05,
+      "used_meta": false,
+      "frozen": false,
+      "effective_lr": 0.0356,
+      "committed": false,
+      "writes_committed": 0,
+      "traits": {
+        "curiosity": 0.5,
+        "stability": 0.5,
+        "vigilance": 0.5
+      },
+      "prediction": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "step": 0,
+      "regime": "noisy",
+      "gap": 0.2216,
+      "gap_base": 0.2216,
+      "accuracy": 77.8,
+      "phi": 0.4775,
+      "phi_before": 0.05,
+      "used_meta": false,
+      "frozen": false,
+      "effective_lr": 0.0355,
+      "committed": false,
+      "writes_committed": 0,
+      "traits": {
+        "curiosity": 0.5,
+        "stability": 0.5,
+        "vigilance": 0.5
+      },
+      "prediction": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "step": 0,
+      "regime": "noisy",
+      "gap": 0.2339,
+      "gap_base": 0.2339,
+      "accuracy": 76.6,
+      "phi": 0.4733,
+      "phi_before": 0.05,
+      "used_meta": false,
+      "frozen": false,
+      "effective_lr": 0.0354,
+      "committed": false,
+      "writes_committed": 0,
+      "traits": {
+        "curiosity": 0.5,
+        "stability": 0.5,
+        "vigilance": 0.5
+      },
+      "prediction": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "step": 0,
+      "regime": "noisy",
+      "gap": 0.2262,
+      "gap_base": 0.2262,
+      "accuracy": 77.4,
+      "phi": 0.4761,
+      "phi_before": 0.05,
+      "used_meta": false,
+      "frozen": false,
+      "effective_lr": 0.0355,
+      "committed": false,
+      "writes_committed": 0,
+      "traits": {
+        "curiosity": 0.5,
+        "stability": 0.5,
+        "vigilance": 0.5
+      },
+      "prediction": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "step": 0,
+      "regime": "noisy",
+      "gap": 0.2278,
+      "gap_base": 0.2278,
+      "accuracy": 77.2,
+      "phi": 0.4754,
+      "phi_before": 0.05,
+      "used_meta": false,
+      "frozen": false,
+      "effective_lr": 0.0354,
+      "committed": false,
+      "writes_committed": 0,
+      "traits": {
+        "curiosity": 0.5,
+        "stability": 0.5,
+        "vigilance": 0.5
+      },
+      "prediction": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "step": 0,
+      "regime": "noisy",
+      "gap": 0.2316,
+      "gap_base": 0.2316,
+      "accuracy": 76.8,
+      "phi": 0.474,
+      "phi_before": 0.05,
+      "used_meta": false,
+      "frozen": false,
+      "effective_lr": 0.0354,
+      "committed": false,
+      "writes_committed": 0,
+      "traits": {
+        "curiosity": 0.5,
+        "stability": 0.5,
+        "vigilance": 0.5
+      },
+      "prediction": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "step": 0,
+      "regime": "noisy",
+      "gap": 0.2246,
+      "gap_base": 0.2246,
+      "accuracy": 77.5,
+      "phi": 0.4765,
+      "phi_before": 0.05,
+      "used_meta": false,
+      "frozen": false,
+      "effective_lr": 0.0355,
+      "committed": false,
+      "writes_committed": 0,
+      "traits": {
+        "curiosity": 0.5,
+        "stability": 0.5,
+        "vigilance": 0.5
+      },
+      "prediction": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "step": 0,
+      "regime": "noisy",
+      "gap": 0.2237,
+      "gap_base": 0.2237,
+      "accuracy": 77.6,
+      "phi": 0.4768,
+      "phi_before": 0.05,
+      "used_meta": false,
+      "frozen": false,
+      "effective_lr": 0.0355,
+      "committed": false,
+      "writes_committed": 0,
+      "traits": {
+        "curiosity": 0.5,
+        "stability": 0.5,
+        "vigilance": 0.5
+      },
+      "prediction": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "step": 0,
+      "regime": "noisy",
+      "gap": 0.2103,
+      "gap_base": 0.2103,
+      "accuracy": 79.0,
+      "phi": 0.4816,
+      "phi_before": 0.05,
+      "used_meta": false,
+      "frozen": false,
+      "effective_lr": 0.0357,
+      "committed": false,
+      "writes_committed": 0,
+      "traits": {
+        "curiosity": 0.5,
+        "stability": 0.5,
+        "vigilance": 0.5
+      },
+      "prediction": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "step": 0,
+      "regime": "noisy",
+      "gap": 0.2052,
+      "gap_base": 0.2052,
+      "accuracy": 79.5,
+      "phi": 0.4833,
+      "phi_before": 0.05,
+      "used_meta": false,
+      "frozen": false,
+      "effective_lr": 0.0357,
+      "committed": false,
+      "writes_committed": 0,
+      "traits": {
+        "curiosity": 0.5,
+        "stability": 0.5,
+        "vigilance": 0.5
+      },
+      "prediction": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "step": 0,
+      "regime": "drift",
+      "gap": 0.2048,
+      "gap_base": 0.2048,
+      "accuracy": 79.5,
+      "phi": 0.4833,
+      "phi_before": 0.05,
+      "used_meta": false,
+      "frozen": false,
+      "effective_lr": 0.0511,
+      "committed": false,
+      "writes_committed": 0,
+      "traits": {
+        "curiosity": 0.5,
+        "stability": 0.5,
+        "vigilance": 0.5
+      },
+      "prediction": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "step": 0,
+      "regime": "drift",
+      "gap": 0.2006,
+      "gap_base": 0.2006,
+      "accuracy": 79.9,
+      "phi": 0.4847,
+      "phi_before": 0.05,
+      "used_meta": false,
+      "frozen": false,
+      "effective_lr": 0.0511,
+      "committed": false,
+      "writes_committed": 0,
+      "traits": {
+        "curiosity": 0.5,
+        "stability": 0.5,
+        "vigilance": 0.5
+      },
+      "prediction": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "step": 0,
+      "regime": "drift",
+      "gap": 0.201,
+      "gap_base": 0.201,
+      "accuracy": 79.9,
+      "phi": 0.4847,
+      "phi_before": 0.05,
+      "used_meta": false,
+      "frozen": false,
+      "effective_lr": 0.0511,
+      "committed": false,
+      "writes_committed": 0,
+      "traits": {
+        "curiosity": 0.5,
+        "stability": 0.5,
+        "vigilance": 0.5
+      },
+      "prediction": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "step": 0,
+      "regime": "drift",
+      "gap": 0.2209,
+      "gap_base": 0.2209,
+      "accuracy": 77.9,
+      "phi": 0.4778,
+      "phi_before": 0.05,
+      "used_meta": false,
+      "frozen": false,
+      "effective_lr": 0.0508,
+      "committed": false,
+      "writes_committed": 0,
+      "traits": {
+        "curiosity": 0.5,
+        "stability": 0.5,
+        "vigilance": 0.5
+      },
+      "prediction": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "step": 0,
+      "regime": "drift",
+      "gap": 0.2412,
+      "gap_base": 0.2412,
+      "accuracy": 75.9,
+      "phi": 0.4709,
+      "phi_before": 0.05,
+      "used_meta": false,
+      "frozen": false,
+      "effective_lr": 0.0504,
+      "committed": false,
+      "writes_committed": 0,
+      "traits": {
+        "curiosity": 0.5,
+        "stability": 0.5,
+        "vigilance": 0.5
+      },
+      "prediction": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "step": 0,
+      "regime": "drift",
+      "gap": 0.2091,
+      "gap_base": 0.2091,
+      "accuracy": 79.1,
+      "phi": 0.4819,
+      "phi_before": 0.05,
+      "used_meta": false,
+      "frozen": false,
+      "effective_lr": 0.051,
+      "committed": false,
+      "writes_committed": 0,
+      "traits": {
+        "curiosity": 0.5,
+        "stability": 0.5,
+        "vigilance": 0.5
+      },
+      "prediction": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "step": 0,
+      "regime": "drift",
+      "gap": 0.1962,
+      "gap_base": 0.1962,
+      "accuracy": 80.4,
+      "phi": 0.4863,
+      "phi_before": 0.05,
+      "used_meta": false,
+      "frozen": false,
+      "effective_lr": 0.0512,
+      "committed": false,
+      "writes_committed": 0,
+      "traits": {
+        "curiosity": 0.5,
+        "stability": 0.5,
+        "vigilance": 0.5
+      },
+      "prediction": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "step": 0,
+      "regime": "drift",
+      "gap": 0.2008,
+      "gap_base": 0.2008,
+      "accuracy": 79.9,
+      "phi": 0.4847,
+      "phi_before": 0.05,
+      "used_meta": false,
+      "frozen": false,
+      "effective_lr": 0.0511,
+      "committed": false,
+      "writes_committed": 0,
+      "traits": {
+        "curiosity": 0.5,
+        "stability": 0.5,
+        "vigilance": 0.5
+      },
+      "prediction": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "step": 0,
+      "regime": "drift",
+      "gap": 0.2109,
+      "gap_base": 0.2109,
+      "accuracy": 78.9,
+      "phi": 0.4813,
+      "phi_before": 0.05,
+      "used_meta": false,
+      "frozen": false,
+      "effective_lr": 0.051,
+      "committed": false,
+      "writes_committed": 0,
+      "traits": {
+        "curiosity": 0.5,
+        "stability": 0.5,
+        "vigilance": 0.5
+      },
+      "prediction": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "step": 0,
+      "regime": "noisy",
+      "gap": 0.2099,
+      "gap_base": 0.2099,
+      "accuracy": 79.0,
+      "phi": 0.4816,
+      "phi_before": 0.05,
+      "used_meta": false,
+      "frozen": false,
+      "effective_lr": 0.0357,
+      "committed": false,
+      "writes_committed": 0,
+      "traits": {
+        "curiosity": 0.5,
+        "stability": 0.5,
+        "vigilance": 0.5
+      },
+      "prediction": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "step": 0,
+      "regime": "noisy",
+      "gap": 0.2238,
+      "gap_base": 0.2238,
+      "accuracy": 77.6,
+      "phi": 0.4768,
+      "phi_before": 0.05,
+      "used_meta": false,
+      "frozen": false,
+      "effective_lr": 0.0355,
+      "committed": false,
+      "writes_committed": 0,
+      "traits": {
+        "curiosity": 0.5,
+        "stability": 0.5,
+        "vigilance": 0.5
+      },
+      "prediction": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "step": 0,
+      "regime": "noisy",
+      "gap": 0.2293,
+      "gap_base": 0.2293,
+      "accuracy": 77.1,
+      "phi": 0.475,
+      "phi_before": 0.05,
+      "used_meta": false,
+      "frozen": false,
+      "effective_lr": 0.0354,
+      "committed": false,
+      "writes_committed": 0,
+      "traits": {
+        "curiosity": 0.5,
+        "stability": 0.5,
+        "vigilance": 0.5
+      },
+      "prediction": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "step": 0,
+      "regime": "noisy",
+      "gap": 0.2282,
+      "gap_base": 0.2282,
+      "accuracy": 77.2,
+      "phi": 0.4754,
+      "phi_before": 0.05,
+      "used_meta": false,
+      "frozen": false,
+      "effective_lr": 0.0354,
+      "committed": false,
+      "writes_committed": 0,
+      "traits": {
+        "curiosity": 0.5,
+        "stability": 0.5,
+        "vigilance": 0.5
+      },
+      "prediction": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "step": 0,
+      "regime": "noisy",
+      "gap": 0.2293,
+      "gap_base": 0.2293,
+      "accuracy": 77.1,
+      "phi": 0.475,
+      "phi_before": 0.05,
+      "used_meta": false,
+      "frozen": false,
+      "effective_lr": 0.0354,
+      "committed": false,
+      "writes_committed": 0,
+      "traits": {
+        "curiosity": 0.5,
+        "stability": 0.5,
+        "vigilance": 0.5
+      },
+      "prediction": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "step": 0,
+      "regime": "noisy",
+      "gap": 0.2222,
+      "gap_base": 0.2222,
+      "accuracy": 77.8,
+      "phi": 0.4775,
+      "phi_before": 0.05,
+      "used_meta": false,
+      "frozen": false,
+      "effective_lr": 0.0355,
+      "committed": false,
+      "writes_committed": 0,
+      "traits": {
+        "curiosity": 0.5,
+        "stability": 0.5,
+        "vigilance": 0.5
+      },
+      "prediction": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "step": 0,
+      "regime": "noisy",
+      "gap": 0.2279,
+      "gap_base": 0.2279,
+      "accuracy": 77.2,
+      "phi": 0.4754,
+      "phi_before": 0.05,
+      "used_meta": false,
+      "frozen": false,
+      "effective_lr": 0.0354,
+      "committed": false,
+      "writes_committed": 0,
+      "traits": {
+        "curiosity": 0.5,
+        "stability": 0.5,
+        "vigilance": 0.5
+      },
+      "prediction": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "step": 0,
+      "regime": "noisy",
+      "gap": 0.2216,
+      "gap_base": 0.2216,
+      "accuracy": 77.8,
+      "phi": 0.4775,
+      "phi_before": 0.05,
+      "used_meta": false,
+      "frozen": false,
+      "effective_lr": 0.0355,
+      "committed": false,
+      "writes_committed": 0,
+      "traits": {
+        "curiosity": 0.5,
+        "stability": 0.5,
+        "vigilance": 0.5
+      },
+      "prediction": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "step": 0,
+      "regime": "noisy",
+      "gap": 0.2325,
+      "gap_base": 0.2325,
+      "accuracy": 76.7,
+      "phi": 0.4737,
+      "phi_before": 0.05,
+      "used_meta": false,
+      "frozen": false,
+      "effective_lr": 0.0354,
+      "committed": false,
+      "writes_committed": 0,
+      "traits": {
+        "curiosity": 0.5,
+        "stability": 0.5,
+        "vigilance": 0.5
+      },
+      "prediction": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "step": 0,
+      "regime": "noisy",
+      "gap": 0.2231,
+      "gap_base": 0.2231,
+      "accuracy": 77.7,
+      "phi": 0.4771,
+      "phi_before": 0.05,
+      "used_meta": false,
+      "frozen": false,
+      "effective_lr": 0.0355,
+      "committed": false,
+      "writes_committed": 0,
+      "traits": {
+        "curiosity": 0.5,
+        "stability": 0.5,
+        "vigilance": 0.5
+      },
+      "prediction": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "step": 0,
+      "regime": "noisy",
+      "gap": 0.2192,
+      "gap_base": 0.2192,
+      "accuracy": 78.1,
+      "phi": 0.4785,
+      "phi_before": 0.05,
+      "used_meta": false,
+      "frozen": false,
+      "effective_lr": 0.0356,
+      "committed": false,
+      "writes_committed": 0,
+      "traits": {
+        "curiosity": 0.5,
+        "stability": 0.5,
+        "vigilance": 0.5
+      },
+      "prediction": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "step": 0,
+      "regime": "drift",
+      "gap": 0.2052,
+      "gap_base": 0.2052,
+      "accuracy": 79.5,
+      "phi": 0.4833,
+      "phi_before": 0.05,
+      "used_meta": false,
+      "frozen": false,
+      "effective_lr": 0.0511,
+      "committed": false,
+      "writes_committed": 0,
+      "traits": {
+        "curiosity": 0.5,
+        "stability": 0.5,
+        "vigilance": 0.5
+      },
+      "prediction": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "step": 0,
+      "regime": "drift",
+      "gap": 0.1922,
+      "gap_base": 0.1922,
+      "accuracy": 80.8,
+      "phi": 0.4877,
+      "phi_before": 0.05,
+      "used_meta": false,
+      "frozen": false,
+      "effective_lr": 0.0513,
+      "committed": false,
+      "writes_committed": 0,
+      "traits": {
+        "curiosity": 0.5,
+        "stability": 0.5,
+        "vigilance": 0.5
+      },
+      "prediction": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "step": 0,
+      "regime": "drift",
+      "gap": 0.1931,
+      "gap_base": 0.1931,
+      "accuracy": 80.7,
+      "phi": 0.4874,
+      "phi_before": 0.05,
+      "used_meta": false,
+      "frozen": false,
+      "effective_lr": 0.0513,
+      "committed": false,
+      "writes_committed": 0,
+      "traits": {
+        "curiosity": 0.5,
+        "stability": 0.5,
+        "vigilance": 0.5
+      },
+      "prediction": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "step": 0,
+      "regime": "drift",
+      "gap": 0.2147,
+      "gap_base": 0.2147,
+      "accuracy": 78.5,
+      "phi": 0.4799,
+      "phi_before": 0.05,
+      "used_meta": false,
+      "frozen": false,
+      "effective_lr": 0.0509,
+      "committed": false,
+      "writes_committed": 0,
+      "traits": {
+        "curiosity": 0.5,
+        "stability": 0.5,
+        "vigilance": 0.5
+      },
+      "prediction": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "step": 0,
+      "regime": "drift",
+      "gap": 0.2401,
+      "gap_base": 0.2401,
+      "accuracy": 76.0,
+      "phi": 0.4712,
+      "phi_before": 0.05,
+      "used_meta": false,
+      "frozen": false,
+      "effective_lr": 0.0504,
+      "committed": false,
+      "writes_committed": 0,
+      "traits": {
+        "curiosity": 0.5,
+        "stability": 0.5,
+        "vigilance": 0.5
+      },
+      "prediction": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "step": 0,
+      "regime": "drift",
+      "gap": 0.2131,
+      "gap_base": 0.2131,
+      "accuracy": 78.7,
+      "phi": 0.4806,
+      "phi_before": 0.05,
+      "used_meta": false,
+      "frozen": false,
+      "effective_lr": 0.0509,
+      "committed": false,
+      "writes_committed": 0,
+      "traits": {
+        "curiosity": 0.5,
+        "stability": 0.5,
+        "vigilance": 0.5
+      },
+      "prediction": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "step": 0,
+      "regime": "drift",
+      "gap": 0.2024,
+      "gap_base": 0.2024,
+      "accuracy": 79.8,
+      "phi": 0.4843,
+      "phi_before": 0.05,
+      "used_meta": false,
+      "frozen": false,
+      "effective_lr": 0.0511,
+      "committed": false,
+      "writes_committed": 0,
+      "traits": {
+        "curiosity": 0.5,
+        "stability": 0.5,
+        "vigilance": 0.5
+      },
+      "prediction": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "step": 0,
+      "regime": "drift",
+      "gap": 0.1937,
+      "gap_base": 0.1937,
+      "accuracy": 80.6,
+      "phi": 0.487,
+      "phi_before": 0.05,
+      "used_meta": false,
+      "frozen": false,
+      "effective_lr": 0.0513,
+      "committed": false,
+      "writes_committed": 0,
+      "traits": {
+        "curiosity": 0.5,
+        "stability": 0.5,
+        "vigilance": 0.5
+      },
+      "prediction": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "step": 0,
+      "regime": "drift",
+      "gap": 0.1972,
+      "gap_base": 0.1972,
+      "accuracy": 80.3,
+      "phi": 0.486,
+      "phi_before": 0.05,
+      "used_meta": false,
+      "frozen": false,
+      "effective_lr": 0.0512,
+      "committed": false,
+      "writes_committed": 0,
+      "traits": {
+        "curiosity": 0.5,
+        "stability": 0.5,
+        "vigilance": 0.5
+      },
+      "prediction": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "step": 0,
+      "regime": "noisy",
+      "gap": 0.2144,
+      "gap_base": 0.2144,
+      "accuracy": 78.6,
+      "phi": 0.4802,
+      "phi_before": 0.05,
+      "used_meta": false,
+      "frozen": false,
+      "effective_lr": 0.0356,
+      "committed": false,
+      "writes_committed": 0,
+      "traits": {
+        "curiosity": 0.5,
+        "stability": 0.5,
+        "vigilance": 0.5
+      },
+      "prediction": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "step": 0,
+      "regime": "noisy",
+      "gap": 0.2292,
+      "gap_base": 0.2292,
+      "accuracy": 77.1,
+      "phi": 0.475,
+      "phi_before": 0.05,
+      "used_meta": false,
+      "frozen": false,
+      "effective_lr": 0.0354,
+      "committed": false,
+      "writes_committed": 0,
+      "traits": {
+        "curiosity": 0.5,
+        "stability": 0.5,
+        "vigilance": 0.5
+      },
+      "prediction": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "step": 0,
+      "regime": "noisy",
+      "gap": 0.2219,
+      "gap_base": 0.2219,
+      "accuracy": 77.8,
+      "phi": 0.4775,
+      "phi_before": 0.05,
+      "used_meta": false,
+      "frozen": false,
+      "effective_lr": 0.0355,
+      "committed": false,
+      "writes_committed": 0,
+      "traits": {
+        "curiosity": 0.5,
+        "stability": 0.5,
+        "vigilance": 0.5
+      },
+      "prediction": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "step": 0,
+      "regime": "noisy",
+      "gap": 0.2271,
+      "gap_base": 0.2271,
+      "accuracy": 77.3,
+      "phi": 0.4757,
+      "phi_before": 0.05,
+      "used_meta": false,
+      "frozen": false,
+      "effective_lr": 0.0354,
+      "committed": false,
+      "writes_committed": 0,
+      "traits": {
+        "curiosity": 0.5,
+        "stability": 0.5,
+        "vigilance": 0.5
+      },
+      "prediction": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "step": 0,
+      "regime": "noisy",
+      "gap": 0.2319,
+      "gap_base": 0.2319,
+      "accuracy": 76.8,
+      "phi": 0.474,
+      "phi_before": 0.05,
+      "used_meta": false,
+      "frozen": false,
+      "effective_lr": 0.0354,
+      "committed": false,
+      "writes_committed": 0,
+      "traits": {
+        "curiosity": 0.5,
+        "stability": 0.5,
+        "vigilance": 0.5
+      },
+      "prediction": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "step": 0,
+      "regime": "noisy",
+      "gap": 0.2198,
+      "gap_base": 0.2198,
+      "accuracy": 78.0,
+      "phi": 0.4782,
+      "phi_before": 0.05,
+      "used_meta": false,
+      "frozen": false,
+      "effective_lr": 0.0355,
+      "committed": false,
+      "writes_committed": 0,
+      "traits": {
+        "curiosity": 0.5,
+        "stability": 0.5,
+        "vigilance": 0.5
+      },
+      "prediction": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "step": 0,
+      "regime": "noisy",
+      "gap": 0.2257,
+      "gap_base": 0.2257,
+      "accuracy": 77.4,
+      "phi": 0.4761,
+      "phi_before": 0.05,
+      "used_meta": false,
+      "frozen": false,
+      "effective_lr": 0.0355,
+      "committed": false,
+      "writes_committed": 0,
+      "traits": {
+        "curiosity": 0.5,
+        "stability": 0.5,
+        "vigilance": 0.5
+      },
+      "prediction": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "step": 0,
+      "regime": "noisy",
+      "gap": 0.216,
+      "gap_base": 0.216,
+      "accuracy": 78.4,
+      "phi": 0.4795,
+      "phi_before": 0.05,
+      "used_meta": false,
+      "frozen": false,
+      "effective_lr": 0.0356,
+      "committed": false,
+      "writes_committed": 0,
+      "traits": {
+        "curiosity": 0.5,
+        "stability": 0.5,
+        "vigilance": 0.5
+      },
+      "prediction": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "step": 0,
+      "regime": "noisy",
+      "gap": 0.2214,
+      "gap_base": 0.2214,
+      "accuracy": 77.9,
+      "phi": 0.4778,
+      "phi_before": 0.05,
+      "used_meta": false,
+      "frozen": false,
+      "effective_lr": 0.0355,
+      "committed": false,
+      "writes_committed": 0,
+      "traits": {
+        "curiosity": 0.5,
+        "stability": 0.5,
+        "vigilance": 0.5
+      },
+      "prediction": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "step": 0,
+      "regime": "noisy",
+      "gap": 0.2103,
+      "gap_base": 0.2103,
+      "accuracy": 79.0,
+      "phi": 0.4816,
+      "phi_before": 0.05,
+      "used_meta": false,
+      "frozen": false,
+      "effective_lr": 0.0357,
+      "committed": false,
+      "writes_committed": 0,
+      "traits": {
+        "curiosity": 0.5,
+        "stability": 0.5,
+        "vigilance": 0.5
+      },
+      "prediction": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "step": 0,
+      "regime": "noisy",
+      "gap": 0.2088,
+      "gap_base": 0.2088,
+      "accuracy": 79.1,
+      "phi": 0.4819,
+      "phi_before": 0.05,
+      "used_meta": false,
+      "frozen": false,
+      "effective_lr": 0.0357,
+      "committed": false,
+      "writes_committed": 0,
+      "traits": {
+        "curiosity": 0.5,
+        "stability": 0.5,
+        "vigilance": 0.5
+      },
+      "prediction": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "step": 0,
+      "regime": "drift",
+      "gap": 0.2102,
+      "gap_base": 0.2102,
+      "accuracy": 79.0,
+      "phi": 0.4816,
+      "phi_before": 0.05,
+      "used_meta": false,
+      "frozen": false,
+      "effective_lr": 0.051,
+      "committed": false,
+      "writes_committed": 0,
+      "traits": {
+        "curiosity": 0.5,
+        "stability": 0.5,
+        "vigilance": 0.5
+      },
+      "prediction": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "step": 0,
+      "regime": "drift",
+      "gap": 0.2015,
+      "gap_base": 0.2015,
+      "accuracy": 79.9,
+      "phi": 0.4846,
+      "phi_before": 0.05,
+      "used_meta": false,
+      "frozen": false,
+      "effective_lr": 0.0511,
+      "committed": false,
+      "writes_committed": 0,
+      "traits": {
+        "curiosity": 0.5,
+        "stability": 0.5,
+        "vigilance": 0.5
+      },
+      "prediction": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "step": 0,
+      "regime": "drift",
+      "gap": 0.1929,
+      "gap_base": 0.1929,
+      "accuracy": 80.7,
+      "phi": 0.4874,
+      "phi_before": 0.05,
+      "used_meta": false,
+      "frozen": false,
+      "effective_lr": 0.0513,
+      "committed": false,
+      "writes_committed": 0,
+      "traits": {
+        "curiosity": 0.5,
+        "stability": 0.5,
+        "vigilance": 0.5
+      },
+      "prediction": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "step": 0,
+      "regime": "drift",
+      "gap": 0.2171,
+      "gap_base": 0.2171,
+      "accuracy": 78.3,
+      "phi": 0.4792,
+      "phi_before": 0.05,
+      "used_meta": false,
+      "frozen": false,
+      "effective_lr": 0.0508,
+      "committed": false,
+      "writes_committed": 0,
+      "traits": {
+        "curiosity": 0.5,
+        "stability": 0.5,
+        "vigilance": 0.5
+      },
+      "prediction": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    }
+  ],
+  "C": [
+    {
+      "step": 0,
+      "regime": "drift",
+      "gap": 0.2412,
+      "gap_base": 0.2412,
+      "accuracy": 75.9,
+      "phi": 0.4709,
+      "phi_before": 0.05,
+      "used_meta": false,
+      "frozen": false,
+      "effective_lr": 0.0504,
+      "committed": true,
+      "writes_committed": 1,
+      "traits": {
+        "curiosity": 0.5001,
+        "stability": 0.5057,
+        "vigilance": 0.4975
+      },
+      "prediction": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "step": 1,
+      "regime": "drift",
+      "gap": 0.212,
+      "gap_base": 0.212,
+      "accuracy": 78.8,
+      "phi": 0.5509,
+      "phi_before": 0.4709,
+      "used_meta": false,
+      "frozen": false,
+      "effective_lr": 0.0548,
+      "committed": true,
+      "writes_committed": 2,
+      "traits": {
+        "curiosity": 0.5022,
+        "stability": 0.5103,
+        "vigilance": 0.4965
+      },
+      "prediction": [
+        0.5001,
+        0.5057,
+        0.4975
+      ]
+    },
+    {
+      "step": 2,
+      "regime": "drift",
+      "gap": 0.1928,
+      "gap_base": 0.1928,
+      "accuracy": 80.7,
+      "phi": 0.8323,
+      "phi_before": 0.5509,
+      "used_meta": false,
+      "frozen": false,
+      "effective_lr": 0.0706,
+      "committed": true,
+      "writes_committed": 3,
+      "traits": {
+        "curiosity": 0.5077,
+        "stability": 0.5133,
+        "vigilance": 0.4961
+      },
+      "prediction": [
+        0.5022,
+        0.5103,
+        0.4965
+      ]
+    },
+    {
+      "step": 3,
+      "regime": "drift",
+      "gap": 0.1742,
+      "gap_base": 0.1742,
+      "accuracy": 82.6,
+      "phi": 0.8395,
+      "phi_before": 0.8323,
+      "used_meta": false,
+      "frozen": false,
+      "effective_lr": 0.071,
+      "committed": true,
+      "writes_committed": 4,
+      "traits": {
+        "curiosity": 0.5127,
+        "stability": 0.5136,
+        "vigilance": 0.4967
+      },
+      "prediction": [
+        0.5077,
+        0.5133,
+        0.4961
+      ]
+    },
+    {
+      "step": 4,
+      "regime": "drift",
+      "gap": 0.1791,
+      "gap_base": 0.1791,
+      "accuracy": 82.1,
+      "phi": 0.8395,
+      "phi_before": 0.8395,
+      "used_meta": false,
+      "frozen": false,
+      "effective_lr": 0.071,
+      "committed": true,
+      "writes_committed": 5,
+      "traits": {
+        "curiosity": 0.5174,
+        "stability": 0.5114,
+        "vigilance": 0.4986
+      },
+      "prediction": [
+        0.5127,
+        0.5136,
+        0.4967
+      ]
+    },
+    {
+      "step": 5,
+      "regime": "noisy",
+      "gap": 0.2009,
+      "gap_base": 0.2009,
+      "accuracy": 79.9,
+      "phi": 0.842,
+      "phi_before": 0.8395,
+      "used_meta": false,
+      "frozen": false,
+      "effective_lr": 0.0498,
+      "committed": true,
+      "writes_committed": 6,
+      "traits": {
+        "curiosity": 0.5189,
+        "stability": 0.5078,
+        "vigilance": 0.5009
+      },
+      "prediction": [
+        0.5174,
+        0.5114,
+        0.4986
+      ]
+    },
+    {
+      "step": 6,
+      "regime": "noisy",
+      "gap": 0.2201,
+      "gap_base": 0.2201,
+      "accuracy": 78.0,
+      "phi": 0.8403,
+      "phi_before": 0.842,
+      "used_meta": false,
+      "frozen": false,
+      "effective_lr": 0.0497,
+      "committed": true,
+      "writes_committed": 7,
+      "traits": {
+        "curiosity": 0.5197,
+        "stability": 0.5045,
+        "vigilance": 0.5037
+      },
+      "prediction": [
+        0.5189,
+        0.5078,
+        0.5009
+      ]
+    },
+    {
+      "step": 7,
+      "regime": "noisy",
+      "gap": 0.2149,
+      "gap_base": 0.2149,
+      "accuracy": 78.5,
+      "phi": 0.8381,
+      "phi_before": 0.8403,
+      "used_meta": false,
+      "frozen": false,
+      "effective_lr": 0.0497,
+      "committed": true,
+      "writes_committed": 8,
+      "traits": {
+        "curiosity": 0.5192,
+        "stability": 0.5017,
+        "vigilance": 0.506
+      },
+      "prediction": [
+        0.5197,
+        0.5045,
+        0.5037
+      ]
+    },
+    {
+      "step": 8,
+      "regime": "noisy",
+      "gap": 0.22,
+      "gap_base": 0.22,
+      "accuracy": 78.0,
+      "phi": 0.8354,
+      "phi_before": 0.8381,
+      "used_meta": false,
+      "frozen": false,
+      "effective_lr": 0.0495,
+      "committed": true,
+      "writes_committed": 9,
+      "traits": {
+        "curiosity": 0.5175,
+        "stability": 0.4992,
+        "vigilance": 0.5082
+      },
+      "prediction": [
+        0.5192,
+        0.5017,
+        0.506
+      ]
+    },
+    {
+      "step": 9,
+      "regime": "noisy",
+      "gap": 0.2129,
+      "gap_base": 0.2129,
+      "accuracy": 78.7,
+      "phi": 0.8331,
+      "phi_before": 0.8354,
+      "used_meta": false,
+      "frozen": false,
+      "effective_lr": 0.0495,
+      "committed": true,
+      "writes_committed": 10,
+      "traits": {
+        "curiosity": 0.5137,
+        "stability": 0.4973,
+        "vigilance": 0.5105
+      },
+      "prediction": [
+        0.5175,
+        0.4992,
+        0.5082
+      ]
+    },
+    {
+      "step": 10,
+      "regime": "noisy",
+      "gap": 0.2168,
+      "gap_base": 0.2168,
+      "accuracy": 78.3,
+      "phi": 0.8317,
+      "phi_before": 0.8331,
+      "used_meta": false,
+      "frozen": false,
+      "effective_lr": 0.0494,
+      "committed": true,
+      "writes_committed": 11,
+      "traits": {
+        "curiosity": 0.5096,
+        "stability": 0.4958,
+        "vigilance": 0.5121
+      },
+      "prediction": [
+        0.5137,
+        0.4973,
+        0.5105
+      ]
+    },
+    {
+      "step": 11,
+      "regime": "noisy",
+      "gap": 0.2206,
+      "gap_base": 0.2206,
+      "accuracy": 77.9,
+      "phi": 0.8293,
+      "phi_before": 0.8317,
+      "used_meta": false,
+      "frozen": false,
+      "effective_lr": 0.0493,
+      "committed": true,
+      "writes_committed": 12,
+      "traits": {
+        "curiosity": 0.5059,
+        "stability": 0.4948,
+        "vigilance": 0.5131
+      },
+      "prediction": [
+        0.5096,
+        0.4958,
+        0.5121
+      ]
+    },
+    {
+      "step": 12,
+      "regime": "noisy",
+      "gap": 0.2191,
+      "gap_base": 0.2191,
+      "accuracy": 78.1,
+      "phi": 0.8266,
+      "phi_before": 0.8293,
+      "used_meta": false,
+      "frozen": false,
+      "effective_lr": 0.0492,
+      "committed": true,
+      "writes_committed": 13,
+      "traits": {
+        "curiosity": 0.5026,
+        "stability": 0.4945,
+        "vigilance": 0.5136
+      },
+      "prediction": [
+        0.5059,
+        0.4948,
+        0.5131
+      ]
+    },
+    {
+      "step": 13,
+      "regime": "noisy",
+      "gap": 0.2093,
+      "gap_base": 0.2093,
+      "accuracy": 79.1,
+      "phi": 0.8239,
+      "phi_before": 0.8266,
+      "used_meta": false,
+      "frozen": false,
+      "effective_lr": 0.0491,
+      "committed": true,
+      "writes_committed": 14,
+      "traits": {
+        "curiosity": 0.4996,
+        "stability": 0.4949,
+        "vigilance": 0.5126
+      },
+      "prediction": [
+        0.5026,
+        0.4945,
+        0.5136
+      ]
+    },
+    {
+      "step": 14,
+      "regime": "noisy",
+      "gap": 0.2164,
+      "gap_base": 0.2164,
+      "accuracy": 78.4,
+      "phi": 0.8211,
+      "phi_before": 0.8239,
+      "used_meta": false,
+      "frozen": false,
+      "effective_lr": 0.049,
+      "committed": true,
+      "writes_committed": 15,
+      "traits": {
+        "curiosity": 0.497,
+        "stability": 0.4957,
+        "vigilance": 0.5111
+      },
+      "prediction": [
+        0.4996,
+        0.4949,
+        0.5126
+      ]
+    },
+    {
+      "step": 15,
+      "regime": "noisy",
+      "gap": 0.2104,
+      "gap_base": 0.2104,
+      "accuracy": 79.0,
+      "phi": 0.8194,
+      "phi_before": 0.8211,
+      "used_meta": false,
+      "frozen": false,
+      "effective_lr": 0.0489,
+      "committed": true,
+      "writes_committed": 16,
+      "traits": {
+        "curiosity": 0.4951,
+        "stability": 0.4969,
+        "vigilance": 0.5091
+      },
+      "prediction": [
+        0.497,
+        0.4957,
+        0.5111
+      ]
+    },
+    {
+      "step": 16,
+      "regime": "drift",
+      "gap": 0.1935,
+      "gap_base": 0.1935,
+      "accuracy": 80.7,
+      "phi": 0.8261,
+      "phi_before": 0.8194,
+      "used_meta": false,
+      "frozen": false,
+      "effective_lr": 0.0703,
+      "committed": true,
+      "writes_committed": 17,
+      "traits": {
+        "curiosity": 0.493,
+        "stability": 0.5004,
+        "vigilance": 0.5066
+      },
+      "prediction": [
+        0.4951,
+        0.4969,
+        0.5091
+      ]
+    },
+    {
+      "step": 17,
+      "regime": "drift",
+      "gap": 0.1933,
+      "gap_base": 0.1933,
+      "accuracy": 80.7,
+      "phi": 0.831,
+      "phi_before": 0.8261,
+      "used_meta": false,
+      "frozen": false,
+      "effective_lr": 0.0705,
+      "committed": true,
+      "writes_committed": 18,
+      "traits": {
+        "curiosity": 0.4918,
+        "stability": 0.505,
+        "vigilance": 0.5042
+      },
+      "prediction": [
+        0.493,
+        0.5004,
+        0.5066
+      ]
+    },
+    {
+      "step": 18,
+      "regime": "drift",
+      "gap": 0.1976,
+      "gap_base": 0.1976,
+      "accuracy": 80.2,
+      "phi": 0.8349,
+      "phi_before": 0.831,
+      "used_meta": false,
+      "frozen": false,
+      "effective_lr": 0.0708,
+      "committed": true,
+      "writes_committed": 19,
+      "traits": {
+        "curiosity": 0.4921,
+        "stability": 0.5103,
+        "vigilance": 0.5013
+      },
+      "prediction": [
+        0.4918,
+        0.505,
+        0.5042
+      ]
+    },
+    {
+      "step": 19,
+      "regime": "drift",
+      "gap": 0.2043,
+      "gap_base": 0.2043,
+      "accuracy": 79.6,
+      "phi": 0.8341,
+      "phi_before": 0.8349,
+      "used_meta": false,
+      "frozen": false,
+      "effective_lr": 0.0707,
+      "committed": true,
+      "writes_committed": 20,
+      "traits": {
+        "curiosity": 0.4934,
+        "stability": 0.5146,
+        "vigilance": 0.4984
+      },
+      "prediction": [
+        0.4921,
+        0.5103,
+        0.5013
+      ]
+    },
+    {
+      "step": 20,
+      "regime": "drift",
+      "gap": 0.2402,
+      "gap_base": 0.2402,
+      "accuracy": 76.0,
+      "phi": 0.8317,
+      "phi_before": 0.8341,
+      "used_meta": false,
+      "frozen": false,
+      "effective_lr": 0.0706,
+      "committed": true,
+      "writes_committed": 21,
+      "traits": {
+        "curiosity": 0.4961,
+        "stability": 0.5185,
+        "vigilance": 0.4955
+      },
+      "prediction": [
+        0.4934,
+        0.5146,
+        0.4984
+      ]
+    },
+    {
+      "step": 21,
+      "regime": "drift",
+      "gap": 0.21,
+      "gap_base": 0.21,
+      "accuracy": 79.0,
+      "phi": 0.831,
+      "phi_before": 0.8317,
+      "used_meta": false,
+      "frozen": false,
+      "effective_lr": 0.0705,
+      "committed": true,
+      "writes_committed": 22,
+      "traits": {
+        "curiosity": 0.5007,
+        "stability": 0.5208,
+        "vigilance": 0.4946
+      },
+      "prediction": [
+        0.4961,
+        0.5185,
+        0.4955
+      ]
+    },
+    {
+      "step": 22,
+      "regime": "drift",
+      "gap": 0.1793,
+      "gap_base": 0.1793,
+      "accuracy": 82.1,
+      "phi": 0.8347,
+      "phi_before": 0.831,
+      "used_meta": false,
+      "frozen": false,
+      "effective_lr": 0.0707,
+      "committed": true,
+      "writes_committed": 23,
+      "traits": {
+        "curiosity": 0.506,
+        "stability": 0.5203,
+        "vigilance": 0.4948
+      },
+      "prediction": [
+        0.5007,
+        0.5208,
+        0.4946
+      ]
+    },
+    {
+      "step": 23,
+      "regime": "drift",
+      "gap": 0.1765,
+      "gap_base": 0.1765,
+      "accuracy": 82.4,
+      "phi": 0.8375,
+      "phi_before": 0.8347,
+      "used_meta": false,
+      "frozen": false,
+      "effective_lr": 0.0709,
+      "committed": true,
+      "writes_committed": 24,
+      "traits": {
+        "curiosity": 0.5118,
+        "stability": 0.5183,
+        "vigilance": 0.496
+      },
+      "prediction": [
+        0.506,
+        0.5203,
+        0.4948
+      ]
+    },
+    {
+      "step": 24,
+      "regime": "drift",
+      "gap": 0.1988,
+      "gap_base": 0.1988,
+      "accuracy": 80.1,
+      "phi": 0.8397,
+      "phi_before": 0.8375,
+      "used_meta": false,
+      "frozen": false,
+      "effective_lr": 0.071,
+      "committed": true,
+      "writes_committed": 25,
+      "traits": {
+        "curiosity": 0.5178,
+        "stability": 0.5147,
+        "vigilance": 0.4982
+      },
+      "prediction": [
+        0.5118,
+        0.5183,
+        0.496
+      ]
+    },
+    {
+      "step": 25,
+      "regime": "noisy",
+      "gap": 0.1962,
+      "gap_base": 0.1962,
+      "accuracy": 80.4,
+      "phi": 0.8414,
+      "phi_before": 0.8397,
+      "used_meta": false,
+      "frozen": false,
+      "effective_lr": 0.0498,
+      "committed": true,
+      "writes_committed": 26,
+      "traits": {
+        "curiosity": 0.519,
+        "stability": 0.5104,
+        "vigilance": 0.5005
+      },
+      "prediction": [
+        0.5178,
+        0.5147,
+        0.4982
+      ]
+    },
+    {
+      "step": 26,
+      "regime": "noisy",
+      "gap": 0.2058,
+      "gap_base": 0.2058,
+      "accuracy": 79.4,
+      "phi": 0.8405,
+      "phi_before": 0.8414,
+      "used_meta": false,
+      "frozen": false,
+      "effective_lr": 0.0497,
+      "committed": true,
+      "writes_committed": 27,
+      "traits": {
+        "curiosity": 0.5193,
+        "stability": 0.5063,
+        "vigilance": 0.5033
+      },
+      "prediction": [
+        0.519,
+        0.5104,
+        0.5005
+      ]
+    },
+    {
+      "step": 27,
+      "regime": "noisy",
+      "gap": 0.2144,
+      "gap_base": 0.2144,
+      "accuracy": 78.6,
+      "phi": 0.8392,
+      "phi_before": 0.8405,
+      "used_meta": false,
+      "frozen": false,
+      "effective_lr": 0.0497,
+      "committed": true,
+      "writes_committed": 28,
+      "traits": {
+        "curiosity": 0.5186,
+        "stability": 0.503,
+        "vigilance": 0.5063
+      },
+      "prediction": [
+        0.5193,
+        0.5063,
+        0.5033
+      ]
+    },
+    {
+      "step": 28,
+      "regime": "noisy",
+      "gap": 0.2277,
+      "gap_base": 0.2277,
+      "accuracy": 77.2,
+      "phi": 0.8375,
+      "phi_before": 0.8392,
+      "used_meta": false,
+      "frozen": false,
+      "effective_lr": 0.0496,
+      "committed": true,
+      "writes_committed": 29,
+      "traits": {
+        "curiosity": 0.5167,
+        "stability": 0.5001,
+        "vigilance": 0.5091
+      },
+      "prediction": [
+        0.5186,
+        0.503,
+        0.5063
+      ]
+    },
+    {
+      "step": 29,
+      "regime": "noisy",
+      "gap": 0.2207,
+      "gap_base": 0.2207,
+      "accuracy": 77.9,
+      "phi": 0.8363,
+      "phi_before": 0.8375,
+      "used_meta": false,
+      "frozen": false,
+      "effective_lr": 0.0496,
+      "committed": true,
+      "writes_committed": 30,
+      "traits": {
+        "curiosity": 0.5135,
+        "stability": 0.4977,
+        "vigilance": 0.5107
+      },
+      "prediction": [
+        0.5167,
+        0.5001,
+        0.5091
+      ]
+    },
+    {
+      "step": 30,
+      "regime": "noisy",
+      "gap": 0.2232,
+      "gap_base": 0.2232,
+      "accuracy": 77.7,
+      "phi": 0.8372,
+      "phi_before": 0.8363,
+      "used_meta": false,
+      "frozen": false,
+      "effective_lr": 0.0496,
+      "committed": true,
+      "writes_committed": 31,
+      "traits": {
+        "curiosity": 0.5092,
+        "stability": 0.496,
+        "vigilance": 0.5124
+      },
+      "prediction": [
+        0.5135,
+        0.4977,
+        0.5107
+      ]
+    },
+    {
+      "step": 31,
+      "regime": "noisy",
+      "gap": 0.2272,
+      "gap_base": 0.2272,
+      "accuracy": 77.3,
+      "phi": 0.8365,
+      "phi_before": 0.8372,
+      "used_meta": false,
+      "frozen": false,
+      "effective_lr": 0.0496,
+      "committed": true,
+      "writes_committed": 32,
+      "traits": {
+        "curiosity": 0.5055,
+        "stability": 0.4949,
+        "vigilance": 0.5132
+      },
+      "prediction": [
+        0.5092,
+        0.496,
+        0.5124
+      ]
+    },
+    {
+      "step": 32,
+      "regime": "noisy",
+      "gap": 0.2197,
+      "gap_base": 0.2197,
+      "accuracy": 78.0,
+      "phi": 0.8329,
+      "phi_before": 0.8365,
+      "used_meta": false,
+      "frozen": false,
+      "effective_lr": 0.0494,
+      "committed": true,
+      "writes_committed": 33,
+      "traits": {
+        "curiosity": 0.5023,
+        "stability": 0.4945,
+        "vigilance": 0.5138
+      },
+      "prediction": [
+        0.5055,
+        0.4949,
+        0.5132
+      ]
+    },
+    {
+      "step": 33,
+      "regime": "noisy",
+      "gap": 0.2191,
+      "gap_base": 0.2191,
+      "accuracy": 78.1,
+      "phi": 0.829,
+      "phi_before": 0.8329,
+      "used_meta": false,
+      "frozen": false,
+      "effective_lr": 0.0493,
+      "committed": true,
+      "writes_committed": 34,
+      "traits": {
+        "curiosity": 0.4995,
+        "stability": 0.4947,
+        "vigilance": 0.5133
+      },
+      "prediction": [
+        0.5023,
+        0.4945,
+        0.5138
+      ]
+    },
+    {
+      "step": 34,
+      "regime": "noisy",
+      "gap": 0.2066,
+      "gap_base": 0.2066,
+      "accuracy": 79.3,
+      "phi": 0.8257,
+      "phi_before": 0.829,
+      "used_meta": false,
+      "frozen": false,
+      "effective_lr": 0.0492,
+      "committed": true,
+      "writes_committed": 35,
+      "traits": {
+        "curiosity": 0.4971,
+        "stability": 0.4956,
+        "vigilance": 0.5117
+      },
+      "prediction": [
+        0.4995,
+        0.4947,
+        0.5133
+      ]
+    },
+    {
+      "step": 35,
+      "regime": "noisy",
+      "gap": 0.2019,
+      "gap_base": 0.2019,
+      "accuracy": 79.8,
+      "phi": 0.8255,
+      "phi_before": 0.8257,
+      "used_meta": false,
+      "frozen": false,
+      "effective_lr": 0.0492,
+      "committed": true,
+      "writes_committed": 36,
+      "traits": {
+        "curiosity": 0.4953,
+        "stability": 0.4968,
+        "vigilance": 0.5097
+      },
+      "prediction": [
+        0.4971,
+        0.4956,
+        0.5117
+      ]
+    },
+    {
+      "step": 36,
+      "regime": "drift",
+      "gap": 0.2023,
+      "gap_base": 0.2023,
+      "accuracy": 79.8,
+      "phi": 0.8257,
+      "phi_before": 0.8255,
+      "used_meta": false,
+      "frozen": false,
+      "effective_lr": 0.0702,
+      "committed": true,
+      "writes_committed": 37,
+      "traits": {
+        "curiosity": 0.493,
+        "stability": 0.501,
+        "vigilance": 0.5076
+      },
+      "prediction": [
+        0.4953,
+        0.4968,
+        0.5097
+      ]
+    },
+    {
+      "step": 37,
+      "regime": "drift",
+      "gap": 0.1978,
+      "gap_base": 0.1978,
+      "accuracy": 80.2,
+      "phi": 0.8296,
+      "phi_before": 0.8257,
+      "used_meta": false,
+      "frozen": false,
+      "effective_lr": 0.0705,
+      "committed": true,
+      "writes_committed": 38,
+      "traits": {
+        "curiosity": 0.4919,
+        "stability": 0.5056,
+        "vigilance": 0.5045
+      },
+      "prediction": [
+        0.493,
+        0.501,
+        0.5076
+      ]
+    },
+    {
+      "step": 38,
+      "regime": "drift",
+      "gap": 0.1971,
+      "gap_base": 0.1971,
+      "accuracy": 80.3,
+      "phi": 0.8334,
+      "phi_before": 0.8296,
+      "used_meta": false,
+      "frozen": false,
+      "effective_lr": 0.0707,
+      "committed": true,
+      "writes_committed": 39,
+      "traits": {
+        "curiosity": 0.4923,
+        "stability": 0.5111,
+        "vigilance": 0.5015
+      },
+      "prediction": [
+        0.4919,
+        0.5056,
+        0.5045
+      ]
+    },
+    {
+      "step": 39,
+      "regime": "drift",
+      "gap": 0.2154,
+      "gap_base": 0.2154,
+      "accuracy": 78.5,
+      "phi": 0.8336,
+      "phi_before": 0.8334,
+      "used_meta": false,
+      "frozen": false,
+      "effective_lr": 0.0707,
+      "committed": true,
+      "writes_committed": 40,
+      "traits": {
+        "curiosity": 0.4935,
+        "stability": 0.5156,
+        "vigilance": 0.4985
+      },
+      "prediction": [
+        0.4923,
+        0.5111,
+        0.5015
+      ]
+    },
+    {
+      "step": 40,
+      "regime": "drift",
+      "gap": 0.2343,
+      "gap_base": 0.2343,
+      "accuracy": 76.6,
+      "phi": 0.833,
+      "phi_before": 0.8336,
+      "used_meta": false,
+      "frozen": false,
+      "effective_lr": 0.0706,
+      "committed": true,
+      "writes_committed": 41,
+      "traits": {
+        "curiosity": 0.4959,
+        "stability": 0.519,
+        "vigilance": 0.4957
+      },
+      "prediction": [
+        0.4935,
+        0.5156,
+        0.4985
+      ]
+    },
+    {
+      "step": 41,
+      "regime": "drift",
+      "gap": 0.2004,
+      "gap_base": 0.2004,
+      "accuracy": 80.0,
+      "phi": 0.8338,
+      "phi_before": 0.833,
+      "used_meta": false,
+      "frozen": false,
+      "effective_lr": 0.0707,
+      "committed": true,
+      "writes_committed": 42,
+      "traits": {
+        "curiosity": 0.5004,
+        "stability": 0.5203,
+        "vigilance": 0.4945
+      },
+      "prediction": [
+        0.4959,
+        0.519,
+        0.4957
+      ]
+    },
+    {
+      "step": 42,
+      "regime": "drift",
+      "gap": 0.1862,
+      "gap_base": 0.1862,
+      "accuracy": 81.4,
+      "phi": 0.8372,
+      "phi_before": 0.8338,
+      "used_meta": false,
+      "frozen": false,
+      "effective_lr": 0.0709,
+      "committed": true,
+      "writes_committed": 43,
+      "traits": {
+        "curiosity": 0.5055,
+        "stability": 0.521,
+        "vigilance": 0.4949
+      },
+      "prediction": [
+        0.5004,
+        0.5203,
+        0.4945
+      ]
+    },
+    {
+      "step": 43,
+      "regime": "drift",
+      "gap": 0.1918,
+      "gap_base": 0.1918,
+      "accuracy": 80.8,
+      "phi": 0.8398,
+      "phi_before": 0.8372,
+      "used_meta": false,
+      "frozen": false,
+      "effective_lr": 0.071,
+      "committed": true,
+      "writes_committed": 44,
+      "traits": {
+        "curiosity": 0.5121,
+        "stability": 0.5189,
+        "vigilance": 0.4957
+      },
+      "prediction": [
+        0.5055,
+        0.521,
+        0.4949
+      ]
+    },
+    {
+      "step": 44,
+      "regime": "drift",
+      "gap": 0.2011,
+      "gap_base": 0.2011,
+      "accuracy": 79.9,
+      "phi": 0.8401,
+      "phi_before": 0.8398,
+      "used_meta": false,
+      "frozen": false,
+      "effective_lr": 0.071,
+      "committed": true,
+      "writes_committed": 45,
+      "traits": {
+        "curiosity": 0.518,
+        "stability": 0.5158,
+        "vigilance": 0.4973
+      },
+      "prediction": [
+        0.5121,
+        0.5189,
+        0.4957
+      ]
+    },
+    {
+      "step": 45,
+      "regime": "noisy",
+      "gap": 0.2011,
+      "gap_base": 0.2011,
+      "accuracy": 79.9,
+      "phi": 0.8401,
+      "phi_before": 0.8401,
+      "used_meta": false,
+      "frozen": false,
+      "effective_lr": 0.0497,
+      "committed": true,
+      "writes_committed": 46,
+      "traits": {
+        "curiosity": 0.5192,
+        "stability": 0.5108,
+        "vigilance": 0.5002
+      },
+      "prediction": [
+        0.518,
+        0.5158,
+        0.4973
+      ]
+    },
+    {
+      "step": 46,
+      "regime": "noisy",
+      "gap": 0.2159,
+      "gap_base": 0.2159,
+      "accuracy": 78.4,
+      "phi": 0.8378,
+      "phi_before": 0.8401,
+      "used_meta": false,
+      "frozen": false,
+      "effective_lr": 0.0496,
+      "committed": true,
+      "writes_committed": 47,
+      "traits": {
+        "curiosity": 0.5199,
+        "stability": 0.5066,
+        "vigilance": 0.503
+      },
+      "prediction": [
+        0.5192,
+        0.5108,
+        0.5002
+      ]
+    },
+    {
+      "step": 47,
+      "regime": "noisy",
+      "gap": 0.2222,
+      "gap_base": 0.2222,
+      "accuracy": 77.8,
+      "phi": 0.8346,
+      "phi_before": 0.8378,
+      "used_meta": false,
+      "frozen": false,
+      "effective_lr": 0.0495,
+      "committed": true,
+      "writes_committed": 48,
+      "traits": {
+        "curiosity": 0.5192,
+        "stability": 0.5031,
+        "vigilance": 0.5061
+      },
+      "prediction": [
+        0.5199,
+        0.5066,
+        0.503
+      ]
+    },
+    {
+      "step": 48,
+      "regime": "noisy",
+      "gap": 0.212,
+      "gap_base": 0.2219,
+      "accuracy": 78.8,
+      "phi": 0.8313,
+      "phi_before": 0.8346,
+      "used_meta": true,
+      "frozen": false,
+      "effective_lr": 0.0494,
+      "committed": true,
+      "writes_committed": 49,
+      "traits": {
+        "curiosity": 0.517,
+        "stability": 0.5001,
+        "vigilance": 0.5086
+      },
+      "prediction": [
+        0.5277,
+        0.4919,
+        0.5158
+      ]
+    },
+    {
+      "step": 49,
+      "regime": "noisy",
+      "gap": 0.2137,
+      "gap_base": 0.2237,
+      "accuracy": 78.6,
+      "phi": 0.8313,
+      "phi_before": 0.8313,
+      "used_meta": true,
+      "frozen": false,
+      "effective_lr": 0.0494,
+      "committed": true,
+      "writes_committed": 50,
+      "traits": {
+        "curiosity": 0.5139,
+        "stability": 0.4978,
+        "vigilance": 0.5105
+      },
+      "prediction": [
+        0.5209,
+        0.4869,
+        0.519
+      ]
+    },
+    {
+      "step": 50,
+      "regime": "noisy",
+      "gap": 0.2065,
+      "gap_base": 0.217,
+      "accuracy": 79.4,
+      "phi": 0.8326,
+      "phi_before": 0.8313,
+      "used_meta": true,
+      "frozen": false,
+      "effective_lr": 0.0494,
+      "committed": true,
+      "writes_committed": 51,
+      "traits": {
+        "curiosity": 0.5099,
+        "stability": 0.4961,
+        "vigilance": 0.512
+      },
+      "prediction": [
+        0.5131,
+        0.4838,
+        0.5223
+      ]
+    },
+    {
+      "step": 51,
+      "regime": "noisy",
+      "gap": 0.2125,
+      "gap_base": 0.2238,
+      "accuracy": 78.7,
+      "phi": 0.8322,
+      "phi_before": 0.8326,
+      "used_meta": true,
+      "frozen": false,
+      "effective_lr": 0.0494,
+      "committed": true,
+      "writes_committed": 52,
+      "traits": {
+        "curiosity": 0.506,
+        "stability": 0.4949,
+        "vigilance": 0.5128
+      },
+      "prediction": [
+        0.5043,
+        0.4814,
+        0.5236
+      ]
+    },
+    {
+      "step": 52,
+      "regime": "noisy",
+      "gap": 0.2063,
+      "gap_base": 0.2177,
+      "accuracy": 79.4,
+      "phi": 0.8285,
+      "phi_before": 0.8322,
+      "used_meta": true,
+      "frozen": false,
+      "effective_lr": 0.0493,
+      "committed": true,
+      "writes_committed": 53,
+      "traits": {
+        "curiosity": 0.5025,
+        "stability": 0.4946,
+        "vigilance": 0.5129
+      },
+      "prediction": [
+        0.4958,
+        0.4826,
+        0.5246
+      ]
+    },
+    {
+      "step": 53,
+      "regime": "noisy",
+      "gap": 0.2169,
+      "gap_base": 0.2286,
+      "accuracy": 78.3,
+      "phi": 0.8241,
+      "phi_before": 0.8285,
+      "used_meta": true,
+      "frozen": false,
+      "effective_lr": 0.0491,
+      "committed": true,
+      "writes_committed": 54,
+      "traits": {
+        "curiosity": 0.4994,
+        "stability": 0.4947,
+        "vigilance": 0.5126
+      },
+      "prediction": [
+        0.4874,
+        0.4849,
+        0.5223
+      ]
+    },
+    {
+      "step": 54,
+      "regime": "noisy",
+      "gap": 0.2074,
+      "gap_base": 0.2193,
+      "accuracy": 79.3,
+      "phi": 0.8194,
+      "phi_before": 0.8241,
+      "used_meta": true,
+      "frozen": false,
+      "effective_lr": 0.0489,
+      "committed": true,
+      "writes_committed": 55,
+      "traits": {
+        "curiosity": 0.4969,
+        "stability": 0.4958,
+        "vigilance": 0.5117
+      },
+      "prediction": [
+        0.4804,
+        0.4896,
+        0.5194
+      ]
+    },
+    {
+      "step": 55,
+      "regime": "noisy",
+      "gap": 0.2036,
+      "gap_base": 0.2158,
+      "accuracy": 79.6,
+      "phi": 0.8139,
+      "phi_before": 0.8194,
+      "used_meta": true,
+      "frozen": false,
+      "effective_lr": 0.0487,
+      "committed": true,
+      "writes_committed": 56,
+      "traits": {
+        "curiosity": 0.495,
+        "stability": 0.497,
+        "vigilance": 0.5098
+      },
+      "prediction": [
+        0.4763,
+        0.4951,
+        0.5159
+      ]
+    },
+    {
+      "step": 56,
+      "regime": "drift",
+      "gap": 0.1901,
+      "gap_base": 0.2022,
+      "accuracy": 81.0,
+      "phi": 0.8146,
+      "phi_before": 0.8139,
+      "used_meta": true,
+      "frozen": false,
+      "effective_lr": 0.0696,
+      "committed": true,
+      "writes_committed": 57,
+      "traits": {
+        "curiosity": 0.4927,
+        "stability": 0.5001,
+        "vigilance": 0.5077
+      },
+      "prediction": [
+        0.4749,
+        0.5033,
+        0.511
+      ]
+    },
+    {
+      "step": 57,
+      "regime": "drift",
+      "gap": 0.1767,
+      "gap_base": 0.1892,
+      "accuracy": 82.3,
+      "phi": 0.8209,
+      "phi_before": 0.8146,
+      "used_meta": true,
+      "frozen": false,
+      "effective_lr": 0.07,
+      "committed": true,
+      "writes_committed": 58,
+      "traits": {
+        "curiosity": 0.4918,
+        "stability": 0.505,
+        "vigilance": 0.5049
+      },
+      "prediction": [
+        0.4744,
+        0.5111,
+        0.5042
+      ]
+    },
+    {
+      "step": 58,
+      "regime": "drift",
+      "gap": 0.1766,
+      "gap_base": 0.1896,
+      "accuracy": 82.3,
+      "phi": 0.8264,
+      "phi_before": 0.8209,
+      "used_meta": true,
+      "frozen": false,
+      "effective_lr": 0.0703,
+      "committed": true,
+      "writes_committed": 59,
+      "traits": {
+        "curiosity": 0.4922,
+        "stability": 0.5098,
+        "vigilance": 0.5017
+      },
+      "prediction": [
+        0.4795,
+        0.5214,
+        0.4953
+      ]
+    },
+    {
+      "step": 59,
+      "regime": "drift",
+      "gap": 0.1953,
+      "gap_base": 0.2097,
+      "accuracy": 80.5,
+      "phi": 0.8271,
+      "phi_before": 0.8264,
+      "used_meta": true,
+      "frozen": false,
+      "effective_lr": 0.0703,
+      "committed": true,
+      "writes_committed": 60,
+      "traits": {
+        "curiosity": 0.4934,
+        "stability": 0.5145,
+        "vigilance": 0.4988
+      },
+      "prediction": [
+        0.4858,
+        0.5284,
+        0.4863
+      ]
+    },
+    {
+      "step": 60,
+      "regime": "drift",
+      "gap": 0.2097,
+      "gap_base": 0.2336,
+      "accuracy": 79.0,
+      "phi": 0.8271,
+      "phi_before": 0.8271,
+      "used_meta": true,
+      "frozen": false,
+      "effective_lr": 0.0703,
+      "committed": true,
+      "writes_committed": 61,
+      "traits": {
+        "curiosity": 0.4958,
+        "stability": 0.5184,
+        "vigilance": 0.496
+      },
+      "prediction": [
+        0.4951,
+        0.5434,
+        0.4689
+      ]
+    },
+    {
+      "step": 61,
+      "regime": "drift",
+      "gap": 0.1834,
+      "gap_base": 0.2043,
+      "accuracy": 81.7,
+      "phi": 0.8281,
+      "phi_before": 0.8271,
+      "used_meta": true,
+      "frozen": false,
+      "effective_lr": 0.0704,
+      "committed": true,
+      "writes_committed": 62,
+      "traits": {
+        "curiosity": 0.4998,
+        "stability": 0.5203,
+        "vigilance": 0.4948
+      },
+      "prediction": [
+        0.507,
+        0.5458,
+        0.475
+      ]
+    },
+    {
+      "step": 62,
+      "regime": "drift",
+      "gap": 0.1747,
+      "gap_base": 0.1937,
+      "accuracy": 82.5,
+      "phi": 0.8328,
+      "phi_before": 0.8281,
+      "used_meta": true,
+      "frozen": false,
+      "effective_lr": 0.0706,
+      "committed": true,
+      "writes_committed": 63,
+      "traits": {
+        "curiosity": 0.5061,
+        "stability": 0.5202,
+        "vigilance": 0.4948
+      },
+      "prediction": [
+        0.5201,
+        0.5429,
+        0.4822
+      ]
+    },
+    {
+      "step": 63,
+      "regime": "drift",
+      "gap": 0.1656,
+      "gap_base": 0.1844,
+      "accuracy": 83.4,
+      "phi": 0.8375,
+      "phi_before": 0.8328,
+      "used_meta": true,
+      "frozen": false,
+      "effective_lr": 0.0709,
+      "committed": true,
+      "writes_committed": 64,
+      "traits": {
+        "curiosity": 0.5121,
+        "stability": 0.5185,
+        "vigilance": 0.4957
+      },
+      "prediction": [
+        0.5343,
+        0.5355,
+        0.49
+      ]
+    },
+    {
+      "step": 64,
+      "regime": "drift",
+      "gap": 0.1675,
+      "gap_base": 0.1876,
+      "accuracy": 83.3,
+      "phi": 0.8413,
+      "phi_before": 0.8375,
+      "used_meta": true,
+      "frozen": false,
+      "effective_lr": 0.0711,
+      "committed": true,
+      "writes_committed": 65,
+      "traits": {
+        "curiosity": 0.5173,
+        "stability": 0.5155,
+        "vigilance": 0.4977
+      },
+      "prediction": [
+        0.546,
+        0.5264,
+        0.4983
+      ]
+    },
+    {
+      "step": 65,
+      "regime": "noisy",
+      "gap": 0.1842,
+      "gap_base": 0.205,
+      "accuracy": 81.6,
+      "phi": 0.8418,
+      "phi_before": 0.8413,
+      "used_meta": true,
+      "frozen": false,
+      "effective_lr": 0.0498,
+      "committed": true,
+      "writes_committed": 66,
+      "traits": {
+        "curiosity": 0.519,
+        "stability": 0.5108,
+        "vigilance": 0.4999
+      },
+      "prediction": [
+        0.552,
+        0.5136,
+        0.5077
+      ]
+    },
+    {
+      "step": 66,
+      "regime": "noisy",
+      "gap": 0.1984,
+      "gap_base": 0.2209,
+      "accuracy": 80.2,
+      "phi": 0.8416,
+      "phi_before": 0.8418,
+      "used_meta": true,
+      "frozen": false,
+      "effective_lr": 0.0498,
+      "committed": true,
+      "writes_committed": 67,
+      "traits": {
+        "curiosity": 0.52,
+        "stability": 0.5068,
+        "vigilance": 0.5032
+      },
+      "prediction": [
+        0.5527,
+        0.4984,
+        0.5156
+      ]
+    },
+    {
+      "step": 67,
+      "regime": "noisy",
+      "gap": 0.1908,
+      "gap_base": 0.2139,
+      "accuracy": 80.9,
+      "phi": 0.8383,
+      "phi_before": 0.8416,
+      "used_meta": true,
+      "frozen": false,
+      "effective_lr": 0.0497,
+      "committed": true,
+      "writes_committed": 68,
+      "traits": {
+        "curiosity": 0.5195,
+        "stability": 0.5034,
+        "vigilance": 0.5057
+      },
+      "prediction": [
+        0.5481,
+        0.4869,
+        0.5238
+      ]
+    },
+    {
+      "step": 68,
+      "regime": "noisy",
+      "gap": 0.1969,
+      "gap_base": 0.2209,
+      "accuracy": 80.3,
+      "phi": 0.8342,
+      "phi_before": 0.8383,
+      "used_meta": true,
+      "frozen": false,
+      "effective_lr": 0.0495,
+      "committed": true,
+      "writes_committed": 69,
+      "traits": {
+        "curiosity": 0.5174,
+        "stability": 0.5004,
+        "vigilance": 0.5082
+      },
+      "prediction": [
+        0.5399,
+        0.476,
+        0.5293
+      ]
+    },
+    {
+      "step": 69,
+      "regime": "noisy",
+      "gap": 0.2032,
+      "gap_base": 0.2269,
+      "accuracy": 79.7,
+      "phi": 0.8341,
+      "phi_before": 0.8342,
+      "used_meta": true,
+      "frozen": false,
+      "effective_lr": 0.0495,
+      "committed": true,
+      "writes_committed": 70,
+      "traits": {
+        "curiosity": 0.5136,
+        "stability": 0.4979,
+        "vigilance": 0.5108
+      },
+      "prediction": [
+        0.5271,
+        0.4688,
+        0.5328
+      ]
+    },
+    {
+      "step": 70,
+      "regime": "noisy",
+      "gap": 0.1914,
+      "gap_base": 0.2153,
+      "accuracy": 80.9,
+      "phi": 0.8352,
+      "phi_before": 0.8341,
+      "used_meta": true,
+      "frozen": false,
+      "effective_lr": 0.0495,
+      "committed": true,
+      "writes_committed": 71,
+      "traits": {
+        "curiosity": 0.5093,
+        "stability": 0.4963,
+        "vigilance": 0.5122
+      },
+      "prediction": [
+        0.5127,
+        0.4662,
+        0.5373
+      ]
+    },
+    {
+      "step": 71,
+      "regime": "noisy",
+      "gap": 0.1967,
+      "gap_base": 0.2212,
+      "accuracy": 80.3,
+      "phi": 0.8348,
+      "phi_before": 0.8352,
+      "used_meta": true,
+      "frozen": false,
+      "effective_lr": 0.0495,
+      "committed": true,
+      "writes_committed": 72,
+      "traits": {
+        "curiosity": 0.5056,
+        "stability": 0.4953,
+        "vigilance": 0.5135
+      },
+      "prediction": [
+        0.4969,
+        0.4639,
+        0.5371
+      ]
+    },
+    {
+      "step": 72,
+      "regime": "noisy",
+      "gap": 0.1876,
+      "gap_base": 0.2118,
+      "accuracy": 81.2,
+      "phi": 0.8304,
+      "phi_before": 0.8348,
+      "used_meta": true,
+      "frozen": false,
+      "effective_lr": 0.0494,
+      "committed": true,
+      "writes_committed": 73,
+      "traits": {
+        "curiosity": 0.5023,
+        "stability": 0.4949,
+        "vigilance": 0.5133
+      },
+      "prediction": [
+        0.483,
+        0.4693,
+        0.5376
+      ]
+    },
+    {
+      "step": 73,
+      "regime": "noisy",
+      "gap": 0.1929,
+      "gap_base": 0.2174,
+      "accuracy": 80.7,
+      "phi": 0.825,
+      "phi_before": 0.8304,
+      "used_meta": true,
+      "frozen": false,
+      "effective_lr": 0.0491,
+      "committed": true,
+      "writes_committed": 74,
+      "traits": {
+        "curiosity": 0.4993,
+        "stability": 0.4952,
+        "vigilance": 0.5129
+      },
+      "prediction": [
+        0.4705,
+        0.4746,
+        0.5331
+      ]
+    },
+    {
+      "step": 74,
+      "regime": "noisy",
+      "gap": 0.1828,
+      "gap_base": 0.2069,
+      "accuracy": 81.7,
+      "phi": 0.8245,
+      "phi_before": 0.825,
+      "used_meta": true,
+      "frozen": false,
+      "effective_lr": 0.0491,
+      "committed": true,
+      "writes_committed": 75,
+      "traits": {
+        "curiosity": 0.4969,
+        "stability": 0.4961,
+        "vigilance": 0.5113
+      },
+      "prediction": [
+        0.4613,
+        0.4859,
+        0.5275
+      ]
+    },
+    {
+      "step": 75,
+      "regime": "noisy",
+      "gap": 0.1815,
+      "gap_base": 0.2053,
+      "accuracy": 81.8,
+      "phi": 0.8245,
+      "phi_before": 0.8245,
+      "used_meta": true,
+      "frozen": false,
+      "effective_lr": 0.0491,
+      "committed": true,
+      "writes_committed": 76,
+      "traits": {
+        "curiosity": 0.4951,
+        "stability": 0.4973,
+        "vigilance": 0.5097
+      },
+      "prediction": [
+        0.4566,
+        0.495,
+        0.5199
+      ]
+    },
+    {
+      "step": 76,
+      "regime": "drift",
+      "gap": 0.1852,
+      "gap_base": 0.208,
+      "accuracy": 81.5,
+      "phi": 0.8251,
+      "phi_before": 0.8245,
+      "used_meta": true,
+      "frozen": false,
+      "effective_lr": 0.0702,
+      "committed": true,
+      "writes_committed": 77,
+      "traits": {
+        "curiosity": 0.4927,
+        "stability": 0.5013,
+        "vigilance": 0.5067
+      },
+      "prediction": [
+        0.4572,
+        0.5082,
+        0.5124
+      ]
+    },
+    {
+      "step": 77,
+      "regime": "drift",
+      "gap": 0.1758,
+      "gap_base": 0.198,
+      "accuracy": 82.4,
+      "phi": 0.8304,
+      "phi_before": 0.8251,
+      "used_meta": true,
+      "frozen": false,
+      "effective_lr": 0.0705,
+      "committed": true,
+      "writes_committed": 78,
+      "traits": {
+        "curiosity": 0.4917,
+        "stability": 0.506,
+        "vigilance": 0.5042
+      },
+      "prediction": [
+        0.4603,
+        0.5212,
+        0.5007
+      ]
+    },
+    {
+      "step": 78,
+      "regime": "drift",
+      "gap": 0.1659,
+      "gap_base": 0.1883,
+      "accuracy": 83.4,
+      "phi": 0.8353,
+      "phi_before": 0.8304,
+      "used_meta": true,
+      "frozen": false,
+      "effective_lr": 0.0708,
+      "committed": true,
+      "writes_committed": 79,
+      "traits": {
+        "curiosity": 0.4918,
+        "stability": 0.5104,
+        "vigilance": 0.5016
+      },
+      "prediction": [
+        0.4701,
+        0.5337,
+        0.4871
+      ]
+    },
+    {
+      "step": 79,
+      "regime": "drift",
+      "gap": 0.187,
+      "gap_base": 0.2115,
+      "accuracy": 81.3,
+      "phi": 0.836,
+      "phi_before": 0.8353,
+      "used_meta": true,
+      "frozen": false,
+      "effective_lr": 0.0708,
+      "committed": true,
+      "writes_committed": 80,
+      "traits": {
+        "curiosity": 0.493,
+        "stability": 0.5152,
+        "vigilance": 0.4987
+      },
+      "prediction": [
+        0.4805,
+        0.5422,
+        0.4756
+      ]
+    }
+  ],
+  "C_NO_RESET": [
+    {
+      "step": 0,
+      "regime": "drift",
+      "gap": 0.2412,
+      "gap_base": 0.2412,
+      "accuracy": 75.9,
+      "phi": 0.4709,
+      "phi_before": 0.05,
+      "used_meta": false,
+      "frozen": false,
+      "effective_lr": 0.0504,
+      "committed": true,
+      "writes_committed": 1,
+      "traits": {
+        "curiosity": 0.5001,
+        "stability": 0.5057,
+        "vigilance": 0.4975
+      },
+      "prediction": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "step": 1,
+      "regime": "drift",
+      "gap": 0.212,
+      "gap_base": 0.212,
+      "accuracy": 78.8,
+      "phi": 0.5509,
+      "phi_before": 0.4709,
+      "used_meta": false,
+      "frozen": false,
+      "effective_lr": 0.0548,
+      "committed": true,
+      "writes_committed": 2,
+      "traits": {
+        "curiosity": 0.5022,
+        "stability": 0.5103,
+        "vigilance": 0.4965
+      },
+      "prediction": [
+        0.5001,
+        0.5057,
+        0.4975
+      ]
+    },
+    {
+      "step": 2,
+      "regime": "drift",
+      "gap": 0.1928,
+      "gap_base": 0.1928,
+      "accuracy": 80.7,
+      "phi": 0.8323,
+      "phi_before": 0.5509,
+      "used_meta": false,
+      "frozen": false,
+      "effective_lr": 0.0706,
+      "committed": true,
+      "writes_committed": 3,
+      "traits": {
+        "curiosity": 0.5077,
+        "stability": 0.5133,
+        "vigilance": 0.4961
+      },
+      "prediction": [
+        0.5022,
+        0.5103,
+        0.4965
+      ]
+    },
+    {
+      "step": 3,
+      "regime": "drift",
+      "gap": 0.1742,
+      "gap_base": 0.1742,
+      "accuracy": 82.6,
+      "phi": 0.8395,
+      "phi_before": 0.8323,
+      "used_meta": false,
+      "frozen": false,
+      "effective_lr": 0.071,
+      "committed": true,
+      "writes_committed": 4,
+      "traits": {
+        "curiosity": 0.5127,
+        "stability": 0.5136,
+        "vigilance": 0.4967
+      },
+      "prediction": [
+        0.5077,
+        0.5133,
+        0.4961
+      ]
+    },
+    {
+      "step": 4,
+      "regime": "drift",
+      "gap": 0.1791,
+      "gap_base": 0.1791,
+      "accuracy": 82.1,
+      "phi": 0.8395,
+      "phi_before": 0.8395,
+      "used_meta": false,
+      "frozen": false,
+      "effective_lr": 0.071,
+      "committed": true,
+      "writes_committed": 5,
+      "traits": {
+        "curiosity": 0.5174,
+        "stability": 0.5114,
+        "vigilance": 0.4986
+      },
+      "prediction": [
+        0.5127,
+        0.5136,
+        0.4967
+      ]
+    },
+    {
+      "step": 5,
+      "regime": "noisy",
+      "gap": 0.2009,
+      "gap_base": 0.2009,
+      "accuracy": 79.9,
+      "phi": 0.842,
+      "phi_before": 0.8395,
+      "used_meta": false,
+      "frozen": false,
+      "effective_lr": 0.0498,
+      "committed": true,
+      "writes_committed": 6,
+      "traits": {
+        "curiosity": 0.5189,
+        "stability": 0.5078,
+        "vigilance": 0.5009
+      },
+      "prediction": [
+        0.5174,
+        0.5114,
+        0.4986
+      ]
+    },
+    {
+      "step": 6,
+      "regime": "noisy",
+      "gap": 0.2201,
+      "gap_base": 0.2201,
+      "accuracy": 78.0,
+      "phi": 0.8403,
+      "phi_before": 0.842,
+      "used_meta": false,
+      "frozen": false,
+      "effective_lr": 0.0497,
+      "committed": true,
+      "writes_committed": 7,
+      "traits": {
+        "curiosity": 0.5197,
+        "stability": 0.5045,
+        "vigilance": 0.5037
+      },
+      "prediction": [
+        0.5189,
+        0.5078,
+        0.5009
+      ]
+    },
+    {
+      "step": 7,
+      "regime": "noisy",
+      "gap": 0.2149,
+      "gap_base": 0.2149,
+      "accuracy": 78.5,
+      "phi": 0.8381,
+      "phi_before": 0.8403,
+      "used_meta": false,
+      "frozen": false,
+      "effective_lr": 0.0497,
+      "committed": true,
+      "writes_committed": 8,
+      "traits": {
+        "curiosity": 0.5192,
+        "stability": 0.5017,
+        "vigilance": 0.506
+      },
+      "prediction": [
+        0.5197,
+        0.5045,
+        0.5037
+      ]
+    },
+    {
+      "step": 8,
+      "regime": "noisy",
+      "gap": 0.22,
+      "gap_base": 0.22,
+      "accuracy": 78.0,
+      "phi": 0.8354,
+      "phi_before": 0.8381,
+      "used_meta": false,
+      "frozen": false,
+      "effective_lr": 0.0495,
+      "committed": true,
+      "writes_committed": 9,
+      "traits": {
+        "curiosity": 0.5175,
+        "stability": 0.4992,
+        "vigilance": 0.5082
+      },
+      "prediction": [
+        0.5192,
+        0.5017,
+        0.506
+      ]
+    },
+    {
+      "step": 9,
+      "regime": "noisy",
+      "gap": 0.2129,
+      "gap_base": 0.2129,
+      "accuracy": 78.7,
+      "phi": 0.8331,
+      "phi_before": 0.8354,
+      "used_meta": false,
+      "frozen": false,
+      "effective_lr": 0.0495,
+      "committed": true,
+      "writes_committed": 10,
+      "traits": {
+        "curiosity": 0.5137,
+        "stability": 0.4973,
+        "vigilance": 0.5105
+      },
+      "prediction": [
+        0.5175,
+        0.4992,
+        0.5082
+      ]
+    },
+    {
+      "step": 10,
+      "regime": "noisy",
+      "gap": 0.2168,
+      "gap_base": 0.2168,
+      "accuracy": 78.3,
+      "phi": 0.8317,
+      "phi_before": 0.8331,
+      "used_meta": false,
+      "frozen": false,
+      "effective_lr": 0.0494,
+      "committed": true,
+      "writes_committed": 11,
+      "traits": {
+        "curiosity": 0.5096,
+        "stability": 0.4958,
+        "vigilance": 0.5121
+      },
+      "prediction": [
+        0.5137,
+        0.4973,
+        0.5105
+      ]
+    },
+    {
+      "step": 11,
+      "regime": "noisy",
+      "gap": 0.2206,
+      "gap_base": 0.2206,
+      "accuracy": 77.9,
+      "phi": 0.8293,
+      "phi_before": 0.8317,
+      "used_meta": false,
+      "frozen": false,
+      "effective_lr": 0.0493,
+      "committed": true,
+      "writes_committed": 12,
+      "traits": {
+        "curiosity": 0.5059,
+        "stability": 0.4948,
+        "vigilance": 0.5131
+      },
+      "prediction": [
+        0.5096,
+        0.4958,
+        0.5121
+      ]
+    },
+    {
+      "step": 12,
+      "regime": "noisy",
+      "gap": 0.2191,
+      "gap_base": 0.2191,
+      "accuracy": 78.1,
+      "phi": 0.8266,
+      "phi_before": 0.8293,
+      "used_meta": false,
+      "frozen": false,
+      "effective_lr": 0.0492,
+      "committed": true,
+      "writes_committed": 13,
+      "traits": {
+        "curiosity": 0.5026,
+        "stability": 0.4945,
+        "vigilance": 0.5136
+      },
+      "prediction": [
+        0.5059,
+        0.4948,
+        0.5131
+      ]
+    },
+    {
+      "step": 13,
+      "regime": "noisy",
+      "gap": 0.2093,
+      "gap_base": 0.2093,
+      "accuracy": 79.1,
+      "phi": 0.8239,
+      "phi_before": 0.8266,
+      "used_meta": false,
+      "frozen": false,
+      "effective_lr": 0.0491,
+      "committed": true,
+      "writes_committed": 14,
+      "traits": {
+        "curiosity": 0.4996,
+        "stability": 0.4949,
+        "vigilance": 0.5126
+      },
+      "prediction": [
+        0.5026,
+        0.4945,
+        0.5136
+      ]
+    },
+    {
+      "step": 14,
+      "regime": "noisy",
+      "gap": 0.2164,
+      "gap_base": 0.2164,
+      "accuracy": 78.4,
+      "phi": 0.8211,
+      "phi_before": 0.8239,
+      "used_meta": false,
+      "frozen": false,
+      "effective_lr": 0.049,
+      "committed": true,
+      "writes_committed": 15,
+      "traits": {
+        "curiosity": 0.497,
+        "stability": 0.4957,
+        "vigilance": 0.5111
+      },
+      "prediction": [
+        0.4996,
+        0.4949,
+        0.5126
+      ]
+    },
+    {
+      "step": 15,
+      "regime": "noisy",
+      "gap": 0.2104,
+      "gap_base": 0.2104,
+      "accuracy": 79.0,
+      "phi": 0.8194,
+      "phi_before": 0.8211,
+      "used_meta": false,
+      "frozen": false,
+      "effective_lr": 0.0489,
+      "committed": true,
+      "writes_committed": 16,
+      "traits": {
+        "curiosity": 0.4951,
+        "stability": 0.4969,
+        "vigilance": 0.5091
+      },
+      "prediction": [
+        0.497,
+        0.4957,
+        0.5111
+      ]
+    },
+    {
+      "step": 16,
+      "regime": "drift",
+      "gap": 0.1935,
+      "gap_base": 0.1935,
+      "accuracy": 80.7,
+      "phi": 0.8261,
+      "phi_before": 0.8194,
+      "used_meta": false,
+      "frozen": false,
+      "effective_lr": 0.0703,
+      "committed": true,
+      "writes_committed": 17,
+      "traits": {
+        "curiosity": 0.493,
+        "stability": 0.5004,
+        "vigilance": 0.5066
+      },
+      "prediction": [
+        0.4951,
+        0.4969,
+        0.5091
+      ]
+    },
+    {
+      "step": 17,
+      "regime": "drift",
+      "gap": 0.1933,
+      "gap_base": 0.1933,
+      "accuracy": 80.7,
+      "phi": 0.831,
+      "phi_before": 0.8261,
+      "used_meta": false,
+      "frozen": false,
+      "effective_lr": 0.0705,
+      "committed": true,
+      "writes_committed": 18,
+      "traits": {
+        "curiosity": 0.4918,
+        "stability": 0.505,
+        "vigilance": 0.5042
+      },
+      "prediction": [
+        0.493,
+        0.5004,
+        0.5066
+      ]
+    },
+    {
+      "step": 18,
+      "regime": "drift",
+      "gap": 0.1976,
+      "gap_base": 0.1976,
+      "accuracy": 80.2,
+      "phi": 0.8349,
+      "phi_before": 0.831,
+      "used_meta": false,
+      "frozen": false,
+      "effective_lr": 0.0708,
+      "committed": true,
+      "writes_committed": 19,
+      "traits": {
+        "curiosity": 0.4921,
+        "stability": 0.5103,
+        "vigilance": 0.5013
+      },
+      "prediction": [
+        0.4918,
+        0.505,
+        0.5042
+      ]
+    },
+    {
+      "step": 19,
+      "regime": "drift",
+      "gap": 0.2043,
+      "gap_base": 0.2043,
+      "accuracy": 79.6,
+      "phi": 0.8341,
+      "phi_before": 0.8349,
+      "used_meta": false,
+      "frozen": false,
+      "effective_lr": 0.0707,
+      "committed": true,
+      "writes_committed": 20,
+      "traits": {
+        "curiosity": 0.4934,
+        "stability": 0.5146,
+        "vigilance": 0.4984
+      },
+      "prediction": [
+        0.4921,
+        0.5103,
+        0.5013
+      ]
+    },
+    {
+      "step": 20,
+      "regime": "drift",
+      "gap": 0.2402,
+      "gap_base": 0.2402,
+      "accuracy": 76.0,
+      "phi": 0.8317,
+      "phi_before": 0.8341,
+      "used_meta": false,
+      "frozen": false,
+      "effective_lr": 0.0706,
+      "committed": true,
+      "writes_committed": 21,
+      "traits": {
+        "curiosity": 0.4961,
+        "stability": 0.5185,
+        "vigilance": 0.4955
+      },
+      "prediction": [
+        0.4934,
+        0.5146,
+        0.4984
+      ]
+    },
+    {
+      "step": 21,
+      "regime": "drift",
+      "gap": 0.21,
+      "gap_base": 0.21,
+      "accuracy": 79.0,
+      "phi": 0.831,
+      "phi_before": 0.8317,
+      "used_meta": false,
+      "frozen": false,
+      "effective_lr": 0.0705,
+      "committed": true,
+      "writes_committed": 22,
+      "traits": {
+        "curiosity": 0.5007,
+        "stability": 0.5208,
+        "vigilance": 0.4946
+      },
+      "prediction": [
+        0.4961,
+        0.5185,
+        0.4955
+      ]
+    },
+    {
+      "step": 22,
+      "regime": "drift",
+      "gap": 0.1793,
+      "gap_base": 0.1793,
+      "accuracy": 82.1,
+      "phi": 0.8347,
+      "phi_before": 0.831,
+      "used_meta": false,
+      "frozen": false,
+      "effective_lr": 0.0707,
+      "committed": true,
+      "writes_committed": 23,
+      "traits": {
+        "curiosity": 0.506,
+        "stability": 0.5203,
+        "vigilance": 0.4948
+      },
+      "prediction": [
+        0.5007,
+        0.5208,
+        0.4946
+      ]
+    },
+    {
+      "step": 23,
+      "regime": "drift",
+      "gap": 0.1765,
+      "gap_base": 0.1765,
+      "accuracy": 82.4,
+      "phi": 0.8375,
+      "phi_before": 0.8347,
+      "used_meta": false,
+      "frozen": false,
+      "effective_lr": 0.0709,
+      "committed": true,
+      "writes_committed": 24,
+      "traits": {
+        "curiosity": 0.5118,
+        "stability": 0.5183,
+        "vigilance": 0.496
+      },
+      "prediction": [
+        0.506,
+        0.5203,
+        0.4948
+      ]
+    },
+    {
+      "step": 24,
+      "regime": "drift",
+      "gap": 0.1988,
+      "gap_base": 0.1988,
+      "accuracy": 80.1,
+      "phi": 0.8397,
+      "phi_before": 0.8375,
+      "used_meta": false,
+      "frozen": false,
+      "effective_lr": 0.071,
+      "committed": true,
+      "writes_committed": 25,
+      "traits": {
+        "curiosity": 0.5178,
+        "stability": 0.5147,
+        "vigilance": 0.4982
+      },
+      "prediction": [
+        0.5118,
+        0.5183,
+        0.496
+      ]
+    },
+    {
+      "step": 25,
+      "regime": "noisy",
+      "gap": 0.1962,
+      "gap_base": 0.1962,
+      "accuracy": 80.4,
+      "phi": 0.8414,
+      "phi_before": 0.8397,
+      "used_meta": false,
+      "frozen": false,
+      "effective_lr": 0.0498,
+      "committed": true,
+      "writes_committed": 26,
+      "traits": {
+        "curiosity": 0.519,
+        "stability": 0.5104,
+        "vigilance": 0.5005
+      },
+      "prediction": [
+        0.5178,
+        0.5147,
+        0.4982
+      ]
+    },
+    {
+      "step": 26,
+      "regime": "noisy",
+      "gap": 0.2058,
+      "gap_base": 0.2058,
+      "accuracy": 79.4,
+      "phi": 0.8405,
+      "phi_before": 0.8414,
+      "used_meta": false,
+      "frozen": false,
+      "effective_lr": 0.0497,
+      "committed": true,
+      "writes_committed": 27,
+      "traits": {
+        "curiosity": 0.5193,
+        "stability": 0.5063,
+        "vigilance": 0.5033
+      },
+      "prediction": [
+        0.519,
+        0.5104,
+        0.5005
+      ]
+    },
+    {
+      "step": 27,
+      "regime": "noisy",
+      "gap": 0.2144,
+      "gap_base": 0.2144,
+      "accuracy": 78.6,
+      "phi": 0.8392,
+      "phi_before": 0.8405,
+      "used_meta": false,
+      "frozen": false,
+      "effective_lr": 0.0497,
+      "committed": true,
+      "writes_committed": 28,
+      "traits": {
+        "curiosity": 0.5186,
+        "stability": 0.503,
+        "vigilance": 0.5063
+      },
+      "prediction": [
+        0.5193,
+        0.5063,
+        0.5033
+      ]
+    },
+    {
+      "step": 28,
+      "regime": "noisy",
+      "gap": 0.2277,
+      "gap_base": 0.2277,
+      "accuracy": 77.2,
+      "phi": 0.8375,
+      "phi_before": 0.8392,
+      "used_meta": false,
+      "frozen": false,
+      "effective_lr": 0.0496,
+      "committed": true,
+      "writes_committed": 29,
+      "traits": {
+        "curiosity": 0.5167,
+        "stability": 0.5001,
+        "vigilance": 0.5091
+      },
+      "prediction": [
+        0.5186,
+        0.503,
+        0.5063
+      ]
+    },
+    {
+      "step": 29,
+      "regime": "noisy",
+      "gap": 0.2207,
+      "gap_base": 0.2207,
+      "accuracy": 77.9,
+      "phi": 0.8363,
+      "phi_before": 0.8375,
+      "used_meta": false,
+      "frozen": false,
+      "effective_lr": 0.0496,
+      "committed": true,
+      "writes_committed": 30,
+      "traits": {
+        "curiosity": 0.5135,
+        "stability": 0.4977,
+        "vigilance": 0.5107
+      },
+      "prediction": [
+        0.5167,
+        0.5001,
+        0.5091
+      ]
+    },
+    {
+      "step": 30,
+      "regime": "noisy",
+      "gap": 0.2232,
+      "gap_base": 0.2232,
+      "accuracy": 77.7,
+      "phi": 0.8372,
+      "phi_before": 0.8363,
+      "used_meta": false,
+      "frozen": false,
+      "effective_lr": 0.0496,
+      "committed": true,
+      "writes_committed": 31,
+      "traits": {
+        "curiosity": 0.5092,
+        "stability": 0.496,
+        "vigilance": 0.5124
+      },
+      "prediction": [
+        0.5135,
+        0.4977,
+        0.5107
+      ]
+    },
+    {
+      "step": 31,
+      "regime": "noisy",
+      "gap": 0.2272,
+      "gap_base": 0.2272,
+      "accuracy": 77.3,
+      "phi": 0.8365,
+      "phi_before": 0.8372,
+      "used_meta": false,
+      "frozen": false,
+      "effective_lr": 0.0496,
+      "committed": true,
+      "writes_committed": 32,
+      "traits": {
+        "curiosity": 0.5055,
+        "stability": 0.4949,
+        "vigilance": 0.5132
+      },
+      "prediction": [
+        0.5092,
+        0.496,
+        0.5124
+      ]
+    },
+    {
+      "step": 32,
+      "regime": "noisy",
+      "gap": 0.2197,
+      "gap_base": 0.2197,
+      "accuracy": 78.0,
+      "phi": 0.8329,
+      "phi_before": 0.8365,
+      "used_meta": false,
+      "frozen": false,
+      "effective_lr": 0.0494,
+      "committed": true,
+      "writes_committed": 33,
+      "traits": {
+        "curiosity": 0.5023,
+        "stability": 0.4945,
+        "vigilance": 0.5138
+      },
+      "prediction": [
+        0.5055,
+        0.4949,
+        0.5132
+      ]
+    },
+    {
+      "step": 33,
+      "regime": "noisy",
+      "gap": 0.2191,
+      "gap_base": 0.2191,
+      "accuracy": 78.1,
+      "phi": 0.829,
+      "phi_before": 0.8329,
+      "used_meta": false,
+      "frozen": false,
+      "effective_lr": 0.0493,
+      "committed": true,
+      "writes_committed": 34,
+      "traits": {
+        "curiosity": 0.4995,
+        "stability": 0.4947,
+        "vigilance": 0.5133
+      },
+      "prediction": [
+        0.5023,
+        0.4945,
+        0.5138
+      ]
+    },
+    {
+      "step": 34,
+      "regime": "noisy",
+      "gap": 0.2066,
+      "gap_base": 0.2066,
+      "accuracy": 79.3,
+      "phi": 0.8257,
+      "phi_before": 0.829,
+      "used_meta": false,
+      "frozen": false,
+      "effective_lr": 0.0492,
+      "committed": true,
+      "writes_committed": 35,
+      "traits": {
+        "curiosity": 0.4971,
+        "stability": 0.4956,
+        "vigilance": 0.5117
+      },
+      "prediction": [
+        0.4995,
+        0.4947,
+        0.5133
+      ]
+    },
+    {
+      "step": 35,
+      "regime": "noisy",
+      "gap": 0.2019,
+      "gap_base": 0.2019,
+      "accuracy": 79.8,
+      "phi": 0.8255,
+      "phi_before": 0.8257,
+      "used_meta": false,
+      "frozen": false,
+      "effective_lr": 0.0492,
+      "committed": true,
+      "writes_committed": 36,
+      "traits": {
+        "curiosity": 0.4953,
+        "stability": 0.4968,
+        "vigilance": 0.5097
+      },
+      "prediction": [
+        0.4971,
+        0.4956,
+        0.5117
+      ]
+    },
+    {
+      "step": 36,
+      "regime": "drift",
+      "gap": 0.2023,
+      "gap_base": 0.2023,
+      "accuracy": 79.8,
+      "phi": 0.8257,
+      "phi_before": 0.8255,
+      "used_meta": false,
+      "frozen": false,
+      "effective_lr": 0.0702,
+      "committed": true,
+      "writes_committed": 37,
+      "traits": {
+        "curiosity": 0.493,
+        "stability": 0.501,
+        "vigilance": 0.5076
+      },
+      "prediction": [
+        0.4953,
+        0.4968,
+        0.5097
+      ]
+    },
+    {
+      "step": 37,
+      "regime": "drift",
+      "gap": 0.1978,
+      "gap_base": 0.1978,
+      "accuracy": 80.2,
+      "phi": 0.8296,
+      "phi_before": 0.8257,
+      "used_meta": false,
+      "frozen": false,
+      "effective_lr": 0.0705,
+      "committed": true,
+      "writes_committed": 38,
+      "traits": {
+        "curiosity": 0.4919,
+        "stability": 0.5056,
+        "vigilance": 0.5045
+      },
+      "prediction": [
+        0.493,
+        0.501,
+        0.5076
+      ]
+    },
+    {
+      "step": 38,
+      "regime": "drift",
+      "gap": 0.1971,
+      "gap_base": 0.1971,
+      "accuracy": 80.3,
+      "phi": 0.8334,
+      "phi_before": 0.8296,
+      "used_meta": false,
+      "frozen": false,
+      "effective_lr": 0.0707,
+      "committed": true,
+      "writes_committed": 39,
+      "traits": {
+        "curiosity": 0.4923,
+        "stability": 0.5111,
+        "vigilance": 0.5015
+      },
+      "prediction": [
+        0.4919,
+        0.5056,
+        0.5045
+      ]
+    },
+    {
+      "step": 39,
+      "regime": "drift",
+      "gap": 0.2154,
+      "gap_base": 0.2154,
+      "accuracy": 78.5,
+      "phi": 0.8336,
+      "phi_before": 0.8334,
+      "used_meta": false,
+      "frozen": false,
+      "effective_lr": 0.0707,
+      "committed": true,
+      "writes_committed": 40,
+      "traits": {
+        "curiosity": 0.4935,
+        "stability": 0.5156,
+        "vigilance": 0.4985
+      },
+      "prediction": [
+        0.4923,
+        0.5111,
+        0.5015
+      ]
+    },
+    {
+      "step": 40,
+      "regime": "drift",
+      "gap": 0.2343,
+      "gap_base": 0.2343,
+      "accuracy": 76.6,
+      "phi": 0.833,
+      "phi_before": 0.8336,
+      "used_meta": false,
+      "frozen": false,
+      "effective_lr": 0.0706,
+      "committed": true,
+      "writes_committed": 41,
+      "traits": {
+        "curiosity": 0.4959,
+        "stability": 0.519,
+        "vigilance": 0.4957
+      },
+      "prediction": [
+        0.4935,
+        0.5156,
+        0.4985
+      ]
+    },
+    {
+      "step": 41,
+      "regime": "drift",
+      "gap": 0.2004,
+      "gap_base": 0.2004,
+      "accuracy": 80.0,
+      "phi": 0.8338,
+      "phi_before": 0.833,
+      "used_meta": false,
+      "frozen": false,
+      "effective_lr": 0.0707,
+      "committed": true,
+      "writes_committed": 42,
+      "traits": {
+        "curiosity": 0.5004,
+        "stability": 0.5203,
+        "vigilance": 0.4945
+      },
+      "prediction": [
+        0.4959,
+        0.519,
+        0.4957
+      ]
+    },
+    {
+      "step": 42,
+      "regime": "drift",
+      "gap": 0.1862,
+      "gap_base": 0.1862,
+      "accuracy": 81.4,
+      "phi": 0.8372,
+      "phi_before": 0.8338,
+      "used_meta": false,
+      "frozen": false,
+      "effective_lr": 0.0709,
+      "committed": true,
+      "writes_committed": 43,
+      "traits": {
+        "curiosity": 0.5055,
+        "stability": 0.521,
+        "vigilance": 0.4949
+      },
+      "prediction": [
+        0.5004,
+        0.5203,
+        0.4945
+      ]
+    },
+    {
+      "step": 43,
+      "regime": "drift",
+      "gap": 0.1918,
+      "gap_base": 0.1918,
+      "accuracy": 80.8,
+      "phi": 0.8398,
+      "phi_before": 0.8372,
+      "used_meta": false,
+      "frozen": false,
+      "effective_lr": 0.071,
+      "committed": true,
+      "writes_committed": 44,
+      "traits": {
+        "curiosity": 0.5121,
+        "stability": 0.5189,
+        "vigilance": 0.4957
+      },
+      "prediction": [
+        0.5055,
+        0.521,
+        0.4949
+      ]
+    },
+    {
+      "step": 44,
+      "regime": "drift",
+      "gap": 0.2011,
+      "gap_base": 0.2011,
+      "accuracy": 79.9,
+      "phi": 0.8401,
+      "phi_before": 0.8398,
+      "used_meta": false,
+      "frozen": false,
+      "effective_lr": 0.071,
+      "committed": true,
+      "writes_committed": 45,
+      "traits": {
+        "curiosity": 0.518,
+        "stability": 0.5158,
+        "vigilance": 0.4973
+      },
+      "prediction": [
+        0.5121,
+        0.5189,
+        0.4957
+      ]
+    },
+    {
+      "step": 45,
+      "regime": "noisy",
+      "gap": 0.2011,
+      "gap_base": 0.2011,
+      "accuracy": 79.9,
+      "phi": 0.8401,
+      "phi_before": 0.8401,
+      "used_meta": false,
+      "frozen": false,
+      "effective_lr": 0.0497,
+      "committed": true,
+      "writes_committed": 46,
+      "traits": {
+        "curiosity": 0.5192,
+        "stability": 0.5108,
+        "vigilance": 0.5002
+      },
+      "prediction": [
+        0.518,
+        0.5158,
+        0.4973
+      ]
+    },
+    {
+      "step": 46,
+      "regime": "noisy",
+      "gap": 0.2159,
+      "gap_base": 0.2159,
+      "accuracy": 78.4,
+      "phi": 0.8378,
+      "phi_before": 0.8401,
+      "used_meta": false,
+      "frozen": false,
+      "effective_lr": 0.0496,
+      "committed": true,
+      "writes_committed": 47,
+      "traits": {
+        "curiosity": 0.5199,
+        "stability": 0.5066,
+        "vigilance": 0.503
+      },
+      "prediction": [
+        0.5192,
+        0.5108,
+        0.5002
+      ]
+    },
+    {
+      "step": 47,
+      "regime": "noisy",
+      "gap": 0.2222,
+      "gap_base": 0.2222,
+      "accuracy": 77.8,
+      "phi": 0.8346,
+      "phi_before": 0.8378,
+      "used_meta": false,
+      "frozen": false,
+      "effective_lr": 0.0495,
+      "committed": true,
+      "writes_committed": 48,
+      "traits": {
+        "curiosity": 0.5192,
+        "stability": 0.5031,
+        "vigilance": 0.5061
+      },
+      "prediction": [
+        0.5199,
+        0.5066,
+        0.503
+      ]
+    },
+    {
+      "step": 48,
+      "regime": "noisy",
+      "gap": 0.212,
+      "gap_base": 0.2219,
+      "accuracy": 78.8,
+      "phi": 0.8313,
+      "phi_before": 0.8346,
+      "used_meta": true,
+      "frozen": false,
+      "effective_lr": 0.0494,
+      "committed": true,
+      "writes_committed": 49,
+      "traits": {
+        "curiosity": 0.517,
+        "stability": 0.5001,
+        "vigilance": 0.5086
+      },
+      "prediction": [
+        0.5277,
+        0.4919,
+        0.5158
+      ]
+    },
+    {
+      "step": 49,
+      "regime": "noisy",
+      "gap": 0.2137,
+      "gap_base": 0.2237,
+      "accuracy": 78.6,
+      "phi": 0.8313,
+      "phi_before": 0.8313,
+      "used_meta": true,
+      "frozen": false,
+      "effective_lr": 0.0494,
+      "committed": true,
+      "writes_committed": 50,
+      "traits": {
+        "curiosity": 0.5139,
+        "stability": 0.4978,
+        "vigilance": 0.5105
+      },
+      "prediction": [
+        0.5209,
+        0.4869,
+        0.519
+      ]
+    },
+    {
+      "step": 50,
+      "regime": "noisy",
+      "gap": 0.2065,
+      "gap_base": 0.217,
+      "accuracy": 79.4,
+      "phi": 0.8326,
+      "phi_before": 0.8313,
+      "used_meta": true,
+      "frozen": false,
+      "effective_lr": 0.0494,
+      "committed": true,
+      "writes_committed": 51,
+      "traits": {
+        "curiosity": 0.5099,
+        "stability": 0.4961,
+        "vigilance": 0.512
+      },
+      "prediction": [
+        0.5131,
+        0.4838,
+        0.5223
+      ]
+    },
+    {
+      "step": 51,
+      "regime": "noisy",
+      "gap": 0.2125,
+      "gap_base": 0.2238,
+      "accuracy": 78.7,
+      "phi": 0.8322,
+      "phi_before": 0.8326,
+      "used_meta": true,
+      "frozen": false,
+      "effective_lr": 0.0494,
+      "committed": true,
+      "writes_committed": 52,
+      "traits": {
+        "curiosity": 0.506,
+        "stability": 0.4949,
+        "vigilance": 0.5128
+      },
+      "prediction": [
+        0.5043,
+        0.4814,
+        0.5236
+      ]
+    },
+    {
+      "step": 52,
+      "regime": "noisy",
+      "gap": 0.2063,
+      "gap_base": 0.2177,
+      "accuracy": 79.4,
+      "phi": 0.8285,
+      "phi_before": 0.8322,
+      "used_meta": true,
+      "frozen": false,
+      "effective_lr": 0.0493,
+      "committed": true,
+      "writes_committed": 53,
+      "traits": {
+        "curiosity": 0.5025,
+        "stability": 0.4946,
+        "vigilance": 0.5129
+      },
+      "prediction": [
+        0.4958,
+        0.4826,
+        0.5246
+      ]
+    },
+    {
+      "step": 53,
+      "regime": "noisy",
+      "gap": 0.2169,
+      "gap_base": 0.2286,
+      "accuracy": 78.3,
+      "phi": 0.8241,
+      "phi_before": 0.8285,
+      "used_meta": true,
+      "frozen": false,
+      "effective_lr": 0.0491,
+      "committed": true,
+      "writes_committed": 54,
+      "traits": {
+        "curiosity": 0.4994,
+        "stability": 0.4947,
+        "vigilance": 0.5126
+      },
+      "prediction": [
+        0.4874,
+        0.4849,
+        0.5223
+      ]
+    },
+    {
+      "step": 54,
+      "regime": "noisy",
+      "gap": 0.2074,
+      "gap_base": 0.2193,
+      "accuracy": 79.3,
+      "phi": 0.8194,
+      "phi_before": 0.8241,
+      "used_meta": true,
+      "frozen": false,
+      "effective_lr": 0.0489,
+      "committed": true,
+      "writes_committed": 55,
+      "traits": {
+        "curiosity": 0.4969,
+        "stability": 0.4958,
+        "vigilance": 0.5117
+      },
+      "prediction": [
+        0.4804,
+        0.4896,
+        0.5194
+      ]
+    },
+    {
+      "step": 55,
+      "regime": "noisy",
+      "gap": 0.2036,
+      "gap_base": 0.2158,
+      "accuracy": 79.6,
+      "phi": 0.8139,
+      "phi_before": 0.8194,
+      "used_meta": true,
+      "frozen": false,
+      "effective_lr": 0.0487,
+      "committed": true,
+      "writes_committed": 56,
+      "traits": {
+        "curiosity": 0.495,
+        "stability": 0.497,
+        "vigilance": 0.5098
+      },
+      "prediction": [
+        0.4763,
+        0.4951,
+        0.5159
+      ]
+    },
+    {
+      "step": 56,
+      "regime": "drift",
+      "gap": 0.1901,
+      "gap_base": 0.2022,
+      "accuracy": 81.0,
+      "phi": 0.8146,
+      "phi_before": 0.8139,
+      "used_meta": true,
+      "frozen": false,
+      "effective_lr": 0.0696,
+      "committed": true,
+      "writes_committed": 57,
+      "traits": {
+        "curiosity": 0.4927,
+        "stability": 0.5001,
+        "vigilance": 0.5077
+      },
+      "prediction": [
+        0.4749,
+        0.5033,
+        0.511
+      ]
+    },
+    {
+      "step": 57,
+      "regime": "drift",
+      "gap": 0.1767,
+      "gap_base": 0.1892,
+      "accuracy": 82.3,
+      "phi": 0.8209,
+      "phi_before": 0.8146,
+      "used_meta": true,
+      "frozen": false,
+      "effective_lr": 0.07,
+      "committed": true,
+      "writes_committed": 58,
+      "traits": {
+        "curiosity": 0.4918,
+        "stability": 0.505,
+        "vigilance": 0.5049
+      },
+      "prediction": [
+        0.4744,
+        0.5111,
+        0.5042
+      ]
+    },
+    {
+      "step": 58,
+      "regime": "drift",
+      "gap": 0.1766,
+      "gap_base": 0.1896,
+      "accuracy": 82.3,
+      "phi": 0.8264,
+      "phi_before": 0.8209,
+      "used_meta": true,
+      "frozen": false,
+      "effective_lr": 0.0703,
+      "committed": true,
+      "writes_committed": 59,
+      "traits": {
+        "curiosity": 0.4922,
+        "stability": 0.5098,
+        "vigilance": 0.5017
+      },
+      "prediction": [
+        0.4795,
+        0.5214,
+        0.4953
+      ]
+    },
+    {
+      "step": 59,
+      "regime": "drift",
+      "gap": 0.1953,
+      "gap_base": 0.2097,
+      "accuracy": 80.5,
+      "phi": 0.8271,
+      "phi_before": 0.8264,
+      "used_meta": true,
+      "frozen": false,
+      "effective_lr": 0.0703,
+      "committed": true,
+      "writes_committed": 60,
+      "traits": {
+        "curiosity": 0.4934,
+        "stability": 0.5145,
+        "vigilance": 0.4988
+      },
+      "prediction": [
+        0.4858,
+        0.5284,
+        0.4863
+      ]
+    },
+    {
+      "step": 60,
+      "regime": "drift",
+      "gap": 0.2097,
+      "gap_base": 0.2336,
+      "accuracy": 79.0,
+      "phi": 0.8271,
+      "phi_before": 0.8271,
+      "used_meta": true,
+      "frozen": false,
+      "effective_lr": 0.0703,
+      "committed": true,
+      "writes_committed": 61,
+      "traits": {
+        "curiosity": 0.4958,
+        "stability": 0.5184,
+        "vigilance": 0.496
+      },
+      "prediction": [
+        0.4951,
+        0.5434,
+        0.4689
+      ]
+    },
+    {
+      "step": 61,
+      "regime": "drift",
+      "gap": 0.1834,
+      "gap_base": 0.2043,
+      "accuracy": 81.7,
+      "phi": 0.8281,
+      "phi_before": 0.8271,
+      "used_meta": true,
+      "frozen": false,
+      "effective_lr": 0.0704,
+      "committed": true,
+      "writes_committed": 62,
+      "traits": {
+        "curiosity": 0.4998,
+        "stability": 0.5203,
+        "vigilance": 0.4948
+      },
+      "prediction": [
+        0.507,
+        0.5458,
+        0.475
+      ]
+    },
+    {
+      "step": 62,
+      "regime": "drift",
+      "gap": 0.1747,
+      "gap_base": 0.1937,
+      "accuracy": 82.5,
+      "phi": 0.8328,
+      "phi_before": 0.8281,
+      "used_meta": true,
+      "frozen": false,
+      "effective_lr": 0.0706,
+      "committed": true,
+      "writes_committed": 63,
+      "traits": {
+        "curiosity": 0.5061,
+        "stability": 0.5202,
+        "vigilance": 0.4948
+      },
+      "prediction": [
+        0.5201,
+        0.5429,
+        0.4822
+      ]
+    },
+    {
+      "step": 63,
+      "regime": "drift",
+      "gap": 0.1656,
+      "gap_base": 0.1844,
+      "accuracy": 83.4,
+      "phi": 0.8375,
+      "phi_before": 0.8328,
+      "used_meta": true,
+      "frozen": false,
+      "effective_lr": 0.0709,
+      "committed": true,
+      "writes_committed": 64,
+      "traits": {
+        "curiosity": 0.5121,
+        "stability": 0.5185,
+        "vigilance": 0.4957
+      },
+      "prediction": [
+        0.5343,
+        0.5355,
+        0.49
+      ]
+    },
+    {
+      "step": 64,
+      "regime": "drift",
+      "gap": 0.1675,
+      "gap_base": 0.1876,
+      "accuracy": 83.3,
+      "phi": 0.8413,
+      "phi_before": 0.8375,
+      "used_meta": true,
+      "frozen": false,
+      "effective_lr": 0.0711,
+      "committed": true,
+      "writes_committed": 65,
+      "traits": {
+        "curiosity": 0.5173,
+        "stability": 0.5155,
+        "vigilance": 0.4977
+      },
+      "prediction": [
+        0.546,
+        0.5264,
+        0.4983
+      ]
+    },
+    {
+      "step": 65,
+      "regime": "noisy",
+      "gap": 0.1842,
+      "gap_base": 0.205,
+      "accuracy": 81.6,
+      "phi": 0.8418,
+      "phi_before": 0.8413,
+      "used_meta": true,
+      "frozen": false,
+      "effective_lr": 0.0498,
+      "committed": true,
+      "writes_committed": 66,
+      "traits": {
+        "curiosity": 0.519,
+        "stability": 0.5108,
+        "vigilance": 0.4999
+      },
+      "prediction": [
+        0.552,
+        0.5136,
+        0.5077
+      ]
+    },
+    {
+      "step": 66,
+      "regime": "noisy",
+      "gap": 0.1984,
+      "gap_base": 0.2209,
+      "accuracy": 80.2,
+      "phi": 0.8416,
+      "phi_before": 0.8418,
+      "used_meta": true,
+      "frozen": false,
+      "effective_lr": 0.0498,
+      "committed": true,
+      "writes_committed": 67,
+      "traits": {
+        "curiosity": 0.52,
+        "stability": 0.5068,
+        "vigilance": 0.5032
+      },
+      "prediction": [
+        0.5527,
+        0.4984,
+        0.5156
+      ]
+    },
+    {
+      "step": 67,
+      "regime": "noisy",
+      "gap": 0.1908,
+      "gap_base": 0.2139,
+      "accuracy": 80.9,
+      "phi": 0.8383,
+      "phi_before": 0.8416,
+      "used_meta": true,
+      "frozen": false,
+      "effective_lr": 0.0497,
+      "committed": true,
+      "writes_committed": 68,
+      "traits": {
+        "curiosity": 0.5195,
+        "stability": 0.5034,
+        "vigilance": 0.5057
+      },
+      "prediction": [
+        0.5481,
+        0.4869,
+        0.5238
+      ]
+    },
+    {
+      "step": 68,
+      "regime": "noisy",
+      "gap": 0.1969,
+      "gap_base": 0.2209,
+      "accuracy": 80.3,
+      "phi": 0.8342,
+      "phi_before": 0.8383,
+      "used_meta": true,
+      "frozen": false,
+      "effective_lr": 0.0495,
+      "committed": true,
+      "writes_committed": 69,
+      "traits": {
+        "curiosity": 0.5174,
+        "stability": 0.5004,
+        "vigilance": 0.5082
+      },
+      "prediction": [
+        0.5399,
+        0.476,
+        0.5293
+      ]
+    },
+    {
+      "step": 69,
+      "regime": "noisy",
+      "gap": 0.2032,
+      "gap_base": 0.2269,
+      "accuracy": 79.7,
+      "phi": 0.8341,
+      "phi_before": 0.8342,
+      "used_meta": true,
+      "frozen": false,
+      "effective_lr": 0.0495,
+      "committed": true,
+      "writes_committed": 70,
+      "traits": {
+        "curiosity": 0.5136,
+        "stability": 0.4979,
+        "vigilance": 0.5108
+      },
+      "prediction": [
+        0.5271,
+        0.4688,
+        0.5328
+      ]
+    },
+    {
+      "step": 70,
+      "regime": "noisy",
+      "gap": 0.1914,
+      "gap_base": 0.2153,
+      "accuracy": 80.9,
+      "phi": 0.8352,
+      "phi_before": 0.8341,
+      "used_meta": true,
+      "frozen": false,
+      "effective_lr": 0.0495,
+      "committed": true,
+      "writes_committed": 71,
+      "traits": {
+        "curiosity": 0.5093,
+        "stability": 0.4963,
+        "vigilance": 0.5122
+      },
+      "prediction": [
+        0.5127,
+        0.4662,
+        0.5373
+      ]
+    },
+    {
+      "step": 71,
+      "regime": "noisy",
+      "gap": 0.1967,
+      "gap_base": 0.2212,
+      "accuracy": 80.3,
+      "phi": 0.8348,
+      "phi_before": 0.8352,
+      "used_meta": true,
+      "frozen": false,
+      "effective_lr": 0.0495,
+      "committed": true,
+      "writes_committed": 72,
+      "traits": {
+        "curiosity": 0.5056,
+        "stability": 0.4953,
+        "vigilance": 0.5135
+      },
+      "prediction": [
+        0.4969,
+        0.4639,
+        0.5371
+      ]
+    },
+    {
+      "step": 72,
+      "regime": "noisy",
+      "gap": 0.1876,
+      "gap_base": 0.2118,
+      "accuracy": 81.2,
+      "phi": 0.8304,
+      "phi_before": 0.8348,
+      "used_meta": true,
+      "frozen": false,
+      "effective_lr": 0.0494,
+      "committed": true,
+      "writes_committed": 73,
+      "traits": {
+        "curiosity": 0.5023,
+        "stability": 0.4949,
+        "vigilance": 0.5133
+      },
+      "prediction": [
+        0.483,
+        0.4693,
+        0.5376
+      ]
+    },
+    {
+      "step": 73,
+      "regime": "noisy",
+      "gap": 0.1929,
+      "gap_base": 0.2174,
+      "accuracy": 80.7,
+      "phi": 0.825,
+      "phi_before": 0.8304,
+      "used_meta": true,
+      "frozen": false,
+      "effective_lr": 0.0491,
+      "committed": true,
+      "writes_committed": 74,
+      "traits": {
+        "curiosity": 0.4993,
+        "stability": 0.4952,
+        "vigilance": 0.5129
+      },
+      "prediction": [
+        0.4705,
+        0.4746,
+        0.5331
+      ]
+    },
+    {
+      "step": 74,
+      "regime": "noisy",
+      "gap": 0.1828,
+      "gap_base": 0.2069,
+      "accuracy": 81.7,
+      "phi": 0.8245,
+      "phi_before": 0.825,
+      "used_meta": true,
+      "frozen": false,
+      "effective_lr": 0.0491,
+      "committed": true,
+      "writes_committed": 75,
+      "traits": {
+        "curiosity": 0.4969,
+        "stability": 0.4961,
+        "vigilance": 0.5113
+      },
+      "prediction": [
+        0.4613,
+        0.4859,
+        0.5275
+      ]
+    },
+    {
+      "step": 75,
+      "regime": "noisy",
+      "gap": 0.1815,
+      "gap_base": 0.2053,
+      "accuracy": 81.8,
+      "phi": 0.8245,
+      "phi_before": 0.8245,
+      "used_meta": true,
+      "frozen": false,
+      "effective_lr": 0.0491,
+      "committed": true,
+      "writes_committed": 76,
+      "traits": {
+        "curiosity": 0.4951,
+        "stability": 0.4973,
+        "vigilance": 0.5097
+      },
+      "prediction": [
+        0.4566,
+        0.495,
+        0.5199
+      ]
+    },
+    {
+      "step": 76,
+      "regime": "drift",
+      "gap": 0.1852,
+      "gap_base": 0.208,
+      "accuracy": 81.5,
+      "phi": 0.8251,
+      "phi_before": 0.8245,
+      "used_meta": true,
+      "frozen": false,
+      "effective_lr": 0.0702,
+      "committed": true,
+      "writes_committed": 77,
+      "traits": {
+        "curiosity": 0.4927,
+        "stability": 0.5013,
+        "vigilance": 0.5067
+      },
+      "prediction": [
+        0.4572,
+        0.5082,
+        0.5124
+      ]
+    },
+    {
+      "step": 77,
+      "regime": "drift",
+      "gap": 0.1758,
+      "gap_base": 0.198,
+      "accuracy": 82.4,
+      "phi": 0.8304,
+      "phi_before": 0.8251,
+      "used_meta": true,
+      "frozen": false,
+      "effective_lr": 0.0705,
+      "committed": true,
+      "writes_committed": 78,
+      "traits": {
+        "curiosity": 0.4917,
+        "stability": 0.506,
+        "vigilance": 0.5042
+      },
+      "prediction": [
+        0.4603,
+        0.5212,
+        0.5007
+      ]
+    },
+    {
+      "step": 78,
+      "regime": "drift",
+      "gap": 0.1659,
+      "gap_base": 0.1883,
+      "accuracy": 83.4,
+      "phi": 0.8353,
+      "phi_before": 0.8304,
+      "used_meta": true,
+      "frozen": false,
+      "effective_lr": 0.0708,
+      "committed": true,
+      "writes_committed": 79,
+      "traits": {
+        "curiosity": 0.4918,
+        "stability": 0.5104,
+        "vigilance": 0.5016
+      },
+      "prediction": [
+        0.4701,
+        0.5337,
+        0.4871
+      ]
+    },
+    {
+      "step": 79,
+      "regime": "drift",
+      "gap": 0.187,
+      "gap_base": 0.2115,
+      "accuracy": 81.3,
+      "phi": 0.836,
+      "phi_before": 0.8353,
+      "used_meta": true,
+      "frozen": false,
+      "effective_lr": 0.0708,
+      "committed": true,
+      "writes_committed": 80,
+      "traits": {
+        "curiosity": 0.493,
+        "stability": 0.5152,
+        "vigilance": 0.4987
+      },
+      "prediction": [
+        0.4805,
+        0.5422,
+        0.4756
+      ]
+    }
+  ]
+}
